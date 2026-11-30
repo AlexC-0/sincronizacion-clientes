@@ -1,0 +1,11 @@
+String compactId = System.UUID.randomUUID().toString().replace('-', '').toLowerCase();
+String operationId = compactId.substring(0,8) + '-' + compactId.substring(8,12) + '-' + compactId.substring(12,16) + '-' + compactId.substring(16,20) + '-' + compactId.substring(20);
+HttpRequest request = new HttpRequest();
+request.setEndpoint('callout:SC_Clientes/v1/operaciones/' + operationId);
+request.setMethod('GET');
+request.setTimeout(20000);
+HttpResponse response = new Http().send(request);
+System.assertEquals(404, response.getStatusCode(), 'La sonda debe recibir un 404 del servicio.');
+Map<String,Object> result = (Map<String,Object>)JSON.deserializeUntyped(response.getBody());
+System.assertEquals('OPERACION_NO_ENCONTRADA', result.get('codigo'));
+System.debug(LoggingLevel.INFO, 'Sonda HTTPS: recibida respuesta especifica OPERACION_NO_ENCONTRADA.');

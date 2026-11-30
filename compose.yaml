@@ -1,0 +1,20 @@
+name: sincronizacion-clientes
+services:
+  postgres:
+    image: postgres:17.7-bookworm
+    environment:
+      POSTGRES_USER: sincronizacion
+      POSTGRES_PASSWORD: solo-desarrollo-local
+      POSTGRES_DB: sincronizacion
+    ports:
+      - "127.0.0.1:55438:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./scripts/init-test.sql:/docker-entrypoint-initdb.d/10-test.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sincronizacion -d sincronizacion"]
+      interval: 2s
+      timeout: 5s
+      retries: 30
+volumes:
+  postgres-data:

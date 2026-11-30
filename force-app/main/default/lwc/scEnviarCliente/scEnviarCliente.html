@@ -1,0 +1,20 @@
+<template>
+    <lightning-quick-action-panel header="Enviar al sistema externo">
+        <p>Se enviarán el nombre y el teléfono actuales de esta cuenta.</p>
+        <template lwc:if={error}><p class="slds-text-color_error slds-m-top_small" role="alert">{error}</p></template>
+        <template lwc:if={result}>
+            <div class="slds-m-top_medium" aria-live="polite">
+                <p>Solicitud: {result.referencia}</p>
+                <p>Operación: {result.operacionId}</p>
+                <p>Versión: {result.version}</p>
+                <p>Estado: {stateLabel}</p>
+                <p>{result.diagnostico}</p>
+            </div>
+            <lightning-button class="slds-m-top_small" label="Actualizar estado" onclick={refresh} disabled={busy}></lightning-button>
+            <lightning-button class="slds-m-left_small" label="Abrir solicitud" onclick={openRecord}></lightning-button>
+        </template>
+        <div slot="footer">
+            <lightning-button label="Enviar" variant="brand" onclick={send} disabled={disabled}></lightning-button>
+        </div>
+    </lightning-quick-action-panel>
+</template>

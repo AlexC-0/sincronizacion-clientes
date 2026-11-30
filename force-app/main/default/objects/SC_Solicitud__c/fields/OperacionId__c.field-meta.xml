@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+  <fullName>OperacionId__c</fullName>
+  <caseSensitive>false</caseSensitive>
+  <externalId>true</externalId>
+  <label>UUID de operación</label>
+  <length>36</length>
+  <type>Text</type>
+  <unique>true</unique>
+</CustomField>

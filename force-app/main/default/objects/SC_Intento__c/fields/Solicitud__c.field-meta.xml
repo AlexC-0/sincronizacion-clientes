@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+  <fullName>Solicitud__c</fullName>
+  <label>Solicitud</label>
+  <referenceTo>SC_Solicitud__c</referenceTo>
+  <relationshipLabel>Intentos de envío</relationshipLabel>
+  <relationshipName>Intentos</relationshipName>
+  <reparentableMasterDetail>false</reparentableMasterDetail>
+  <type>MasterDetail</type>
+  <writeRequiresMasterRead>true</writeRequiresMasterRead>
+</CustomField>

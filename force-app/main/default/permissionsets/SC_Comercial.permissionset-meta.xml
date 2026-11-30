@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+<classAccesses><apexClass>SC_Solicitudes</apexClass><enabled>true</enabled></classAccesses>
+<customPermissions><enabled>true</enabled><name>SC_EnviarCliente</name></customPermissions>
+<description>Acción comercial y lectura del seguimiento; las escrituras de solicitudes se realizan en Apex.</description>
+<fieldPermissions><editable>false</editable><field>Account.Phone</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>SC_Solicitud__c.OperacionId__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>SC_Solicitud__c.OrgId__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>SC_Solicitud__c.Version__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>SC_Solicitud__c.Nombre__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>SC_Solicitud__c.Telefono__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>SC_Solicitud__c.Instantanea__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>SC_Solicitud__c.Recibo__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>SC_Solicitud__c.TrabajoId__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>SC_Solicitud__c.Estado__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>SC_Solicitud__c.Codigo__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>SC_Solicitud__c.Diagnostico__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>SC_Intento__c.Codigo__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>SC_Intento__c.Diagnostico__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>SC_Intento__c.Fecha__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>SC_Intento__c.Estado__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>SC_Intento__c.HttpStatus__c</field><readable>true</readable></fieldPermissions>
+<label>Sincronización de clientes: comercial</label>
+<objectPermissions><allowCreate>false</allowCreate><allowDelete>false</allowDelete><allowEdit>false</allowEdit><allowRead>true</allowRead><modifyAllRecords>false</modifyAllRecords><object>Account</object><viewAllRecords>false</viewAllRecords></objectPermissions>
+<objectPermissions><allowCreate>false</allowCreate><allowDelete>false</allowDelete><allowEdit>false</allowEdit><allowRead>true</allowRead><modifyAllRecords>false</modifyAllRecords><object>SC_Solicitud__c</object><viewAllRecords>false</viewAllRecords></objectPermissions>
+<objectPermissions><allowCreate>false</allowCreate><allowDelete>false</allowDelete><allowEdit>false</allowEdit><allowRead>true</allowRead><modifyAllRecords>false</modifyAllRecords><object>SC_Intento__c</object><viewAllRecords>false</viewAllRecords></objectPermissions>
+<tabSettings><tab>SC_Solicitud__c</tab><visibility>Visible</visibility></tabSettings>
+</PermissionSet>
