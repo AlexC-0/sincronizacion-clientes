@@ -2,7 +2,7 @@
 
 API de demostración para enviar instantáneas de Account a PostgreSQL y recuperar el recibo de cada operación. Incluye componentes Salesforce preparados para solicitar y enviar esas instantáneas.
 
-Entrega 3 del 02/12/2026: **consola de Operaciones y recuperación instaladas, 38/38 pruebas Apex y 12/12 pruebas PostgreSQL correctas**. Sonda HTTPS y ambos casos de recuperación comprobados con callouts reales; la demo normal actualiza una sola fila. Pendientes el recorrido visual y la sesión comercial ordinaria. Véanse [estado](docs/STATUS.md), [operación](docs/OPERACIONES.md), [contrato](docs/API.md), [instalación](docs/SALESFORCE.md) y [evidencia de entrega 3](docs/evidencias/ENTREGA-3.md).
+Entrega 4 del 02/12/2026: **recorrido visual validado con Comercial, Operaciones y una identidad sin permisos de negocio; instalación local limpia y reinicio comprobados**. Las 12 pruebas PostgreSQL se ejecutaron de nuevo en una base aislada. Se conservan las 38 pruebas Apex de la entrega 3, sin nuevos despliegues. [Matriz AC-01 a AC-07](docs/STATUS.md), [entrega V1 y demo](docs/ENTREGA-V1.md), [evidencia nueva](docs/evidencias/ENTREGA-4.md), [contrato](docs/API.md), [operación](docs/OPERACIONES.md) e [instalación Salesforce](docs/SALESFORCE.md).
 
 ## Arranque en Windows
 
@@ -62,4 +62,24 @@ La aplicación Sincronización de clientes incluye la acción comercial en su fi
 
 La API tiene una ruta HTTPS temporal de Cloudflare comprobada desde Salesforce mediante Named/External Credential. URL y token permanecen fuera del repositorio. El túnel depende de su proceso y del equipo encendido; véase [HTTPS-DEMO.md](docs/HTTPS-DEMO.md). PostgreSQL sigue en loopback.
 
-La demo real de esta entrega fue iniciada por métodos Apex en la cuenta técnica. Sus permisos temporales se retiraron. La comprobación visual y las sesiones ordinarias continúan pendientes; no equivalen a los callouts y pruebas ya realizados.
+La entrega 4 utilizó sesiones ordinarias separadas: Comercial creó cuentas desde la aplicación y solicitó los envíos; Operaciones consultó y recuperó desde la pantalla. Las tres identidades ficticias temporales quedaron desactivadas al terminar. Para otra demostración se necesita una identidad autorizada activa con los conjuntos de su función.
+
+## Instalación aislada y reinicio
+
+Para ensayar en una copia limpia sin ocupar los puertos de la demo principal, ejecutar desde esa copia:
+
+~~~powershell
+npm.cmd ci --ignore-scripts --no-audit --no-fund
+.\scripts\setup-env.ps1 -DatabasePort 55448 -ApiPort 3018
+.\scripts\postgres-local.ps1 -Port 55448
+npm.cmd run build
+npm.cmd run migrate
+npm.cmd test
+npm.cmd start
+~~~
+
+Ejecutar npm.cmd run demo desde otra terminal situada en la misma copia. La demo utiliza PORT de su .env; API_URL permite una sustitución explícita. PostgreSQL contrasta SHOW data_directory antes de crear bases: se niega a operar si el puerto pertenece al clúster de otra copia. Los parámetros no cambian los puertos de un clúster ya inicializado; conservar su configuración y su .env existentes.
+
+Para reiniciar, detener la API de esa copia, detener PostgreSQL con -Action Stop -Port 55448 y arrancar de nuevo PostgreSQL, migración y API con los mismos valores. La migración no borra el cliente ni sus recibos. Para la demo principal usar los valores por defecto 55438 y 3008. Después recuperar el túnel y actualizar privadamente SC_Clientes siguiendo [HTTPS-DEMO.md](docs/HTTPS-DEMO.md).
+
+El ensayo ejecutado partió de archivos versionados y los ajustes de arranque, sin .env, .local ni node_modules anteriores. Creó una base vacía, instaló dependencias, compiló, migró, pasó 12/12 pruebas y ejecutó la demo. Se comprobó conservación tras reinicio y se detuvo la copia sin eliminar sus datos. Es una reproducción local; no representa una instalación nueva de Salesforce.

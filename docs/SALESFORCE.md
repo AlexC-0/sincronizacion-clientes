@@ -66,12 +66,17 @@ sf.cmd apex run --target-org $Target --file scripts/salesforce-probe.apex
 
 Debe recibir 404 y el código OPERACION_NO_ENCONTRADA. La sonda no crea clientes.
 
-Para la demo comercial ordinaria pendiente: crear o seleccionar una cuenta ficticia accesible en la aplicación SC, enviar, esperar al resultado, vaciar el teléfono y enviar otra vez. Repetir sin cambios debe conservar la segunda solicitud. Cotejar con la SQL de evidencia una sola fila y dos recibos.
+Procedimiento comercial ordinario, comprobado en entrega 4: crear o seleccionar una cuenta ficticia accesible en la aplicación SC, enviar, esperar al resultado, vaciar el teléfono y enviar otra vez. Repetir sin cambios debe conservar la segunda solicitud. Cotejar con la SQL de evidencia una sola fila y dos recibos.
 
 La consola permite consultar un recibo perdido y recuperar una operación no recibida. Los estados, contadores y reglas se describen en [OPERACIONES.md](OPERACIONES.md). El arnés de fallos no debe estar activo para el uso normal.
 
 ## Evidencias y límites
 
-El recorrido real de esta entrega se inició con Anonymous Apex en la cuenta técnica, pasó por Queueable, Named Credential, HTTPS y PostgreSQL. La consulta y recuperación usaron los mismos métodos de servidor que la pantalla; el navegador y la sesión comercial ordinaria no quedaron comprobados.
+La entrega 3 inició el recorrido técnico por Anonymous Apex. La entrega 4 inició altas, cambios, consultas y recuperación desde los componentes de la aplicación con sesiones ordinarias separadas. Los nuevos usuarios usaron el perfil existente Usuario de Platform estándar (00eg70000099BgnAAE), sin View All Data ni Modify All Data. Comercial recibió SC_Comercial + SC_Credencial, Operaciones SC_Operaciones + SC_Credencial y la tercera identidad ningún conjunto SC. Se completó el cambio inicial de contraseña de Salesforce en cada sesión privada, sin correos ni cambios de políticas.
 
-No presentar esas ejecuciones como prueba visual o como prueba de dos usuarios pulsando simultáneamente. Mantener los límites V1 de [STATUS.md](STATUS.md).
+La evidencia visual nueva corresponde a las sesiones ordinarias de entrega 4. No se reprodujeron dos clics reales simultáneos; la evidencia transaccional previa se distingue en [STATUS.md](STATUS.md).
+
+
+En entrega 4 se recuperó el manifiesto por Metadata API y se contrastaron trece archivos de implementación de clases/LWC con los locales, sin diferencias tras normalizar saltos y extremos. No se reinstalaron componentes. El manifiesto y la configuración observada sustentan el procedimiento; no se ensayó una instalación Salesforce en una org vacía. Las credenciales se preparan antes de desplegar SC_Credencial; después se asignan los conjuntos y se abre SC_Clientes, cuya ficha específica evita sustituir páginas de otras aplicaciones.
+
+Los tres usuarios ficticios de entrega 4 fueron desactivados al terminar, liberando sus tres licencias; Platform vuelve a 3/6. Se conservan cuentas y seguimiento, sin conceder permisos SC a la cuenta técnica. Para otra sesión funcional se requieren identidades activas expresamente autorizadas. No se habilitó Login As ni se modificaron perfiles, OWD o políticas globales. Los IDs y resultados están en [ENTREGA-4.json](evidencias/ENTREGA-4.json).

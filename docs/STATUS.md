@@ -1,51 +1,31 @@
 # Alcance y estado
 
-Fecha: 02/12/2026. Entrega 3 sobre 36aae00, repositorio independiente sincronizacion-clientes, main y origin AlexC-0/sincronizacion-clientes. El estado inicial estaba limpio. No se modificaron componentes de otros proyectos.
+Fecha: 02/12/2026. Entrega 4 sobre 0edcfa3, main, origin AlexC-0/sincronizacion-clientes. El estado inicial estaba limpio. Proyecto independiente sincronizacion-clientes. Sin cambios en P06/P07 ni staging, commits o push.
 
-## Resultado de la entrega 3
+V1 cumple el alcance de demostración comprometido y queda preparada para cierre. Los siete criterios tienen evidencia; no queda un requisito obligatorio pendiente. La disponibilidad del túnel y la activación de identidades para otra sesión son preparación operativa, no disponibilidad productiva.
 
-| Recorrido | Estado y evidencia |
-| --- | --- |
-| API Node/TypeScript/PostgreSQL | Conservada; 12/12 pruebas correctas tras añadir el arnés privado |
-| Consola de Operaciones | Implementada e instalada: lista paginada, filtros, detalle, historial y acciones |
-| Consulta y recuperación | GET/PUT asíncronos, intérprete común, reserva transaccional y máximo de tres cupos |
-| Pruebas Apex | 38/38 correctas en validación e instalación |
-| Despliegue principal | 0Afg700000MDX1XCAX, Succeeded, 51 componentes |
-| Ficha Account de la aplicación | 0Afg700000MDle0CAD, Succeeded, 3 componentes; preserva fichas y layouts de otras aplicaciones |
-| Permiso visual de la acción comercial | 0Afg700000ME8x7CAD, Succeeded, 1 bundle, NoTestRun |
-| Acceso a la aplicación desde los conjuntos SC | 0Afg700000MEBYRCA5, Succeeded, 2 conjuntos, NoTestRun |
-| HTTPS externo | Cloudflare Quick Tunnel; certificado y 401/404 comprobados |
-| Sonda desde Salesforce | GET real por SC_Clientes: 404 OPERACION_NO_ENCONTRADA |
-| Alta y actualización | Callouts reales iniciados por métodos Apex: misma fila en v2, teléfono null, dos recibos |
-| Respuesta perdida tras commit | GET recupera éxito; un PUT registrado; xmin, ctid y fecha SQL conservados |
-| Petición que no llegó | GET 404, recuperación con UUID e instantánea originales; segundo PUT aplicado |
-| Consola: métodos de servidor | Lista, detalle, historial y acciones calculadas comprobados con datos reales de demo |
-| Navegador y sesión comercial ordinaria | Recorrido visual no completado |
-| Concurrencia real en la interfaz | No reproducida; exclusión y respuesta tardía probadas en lógica Apex |
-| Permisos temporales | Retirados de la cuenta técnica al terminar; asignaciones preexistentes conservadas |
+## Matriz final
 
-Destino verificado: Developer Edition 00Dg700000R6f8zEAB. Los cambios pertenecen al manifiesto SC. No se cambiaron perfiles, OWD ni credenciales de otros proyectos.
-
-[Operación y límites](OPERACIONES.md), [instalación Salesforce](SALESFORCE.md), [HTTPS temporal](HTTPS-DEMO.md), [evidencia de entrega 3](evidencias/ENTREGA-3.md) y [resultado estructurado](evidencias/ENTREGA-3.json).
-
-## Criterios V1
-
-| Criterio | Evidencia disponible | Pendiente |
+| Criterio | Comprobación y resultado | Evidencia y límites |
 | --- | --- | --- |
-| Alta | API real, Apex en org y fila SQL desde callout real | Recorrido visual como comercial ordinario |
-| Actualización y orden | Una fila v2 y dos recibos reales; consulta de v1 conserva v2; pruebas v3/v2 y A → B → A | Recorrido visual ordinario |
-| Repetición | SQL y HTTP concurrentes; Apex sin segundo encolado; solicitud real sin cambios conserva UUID/v2 | Dos acciones simultáneas reales de interfaz |
-| Rechazo de datos | Rechazo HTTP persistido y GET; GET de rechazo con 200 y rechazo de PUT probados en org | Rechazo real presentado en sesión ordinaria |
-| Recuperación | Ambos casos con HTTPS real, arnés y SQL; tope de tres y consulta posterior probados en org | Ejecutarlos pulsando las acciones de la pantalla |
-| Permisos | Comercial, Operaciones y sin permiso probados con usuarios aislados; campos protegidos; permisos técnicos restaurados | Sesiones ordinarias; la org tiene Account interno ReadWrite, sin denegación entre propietarios bajo Private |
-| Estados visibles | LWC compilados e instalados; DTO y reglas de acciones comprobados con datos reales | Verificación visual y accesibilidad funcional del recorrido |
+| AC-01 Alta | Comercial ordinario crea Account y envía desde la ficha; SC-000004, UUID y v1 visibles, resultado Éxito y una fila SQL | Nueva: [Entrega 4](evidencias/ENTREGA-4.md), ui.normalV1, clientes y detalles del JSON |
+| AC-02 Actualización y protección del orden | Vaciar teléfono produce SC-000005/v2 sobre la misma fila. Consultar v1 conserva v2/null. La cuenta de paginación termina en v12; v3, v7 y v9 tardías se rechazan con VERSION_ANTIGUA | Nueva: recibos y SQL de entrega 4. Se conservan pruebas de orden v3/v2 y A → B → A de entregas anteriores |
+| AC-03 Repetición sin duplicados ni reaplicación | Repetir sin cambios conserva UUID/v2 y dos solicitudes. GET de respuesta perdida conserva xmin, ctid y actualizado_en, sin segundo PUT | Nueva: UI, SQL y auditoría de entrega 4. Concurrencia HTTP/SQL acreditada por la suite; exclusión y respuesta tardía por Apex de entrega 3. No se reprodujeron dos clics simultáneos reales |
+| AC-04 Rechazo comprensible | Teléfono correo@example.invalid guardado en Salesforce; rechazo persistido 422 DATOS_INVALIDOS, diagnóstico de telefono y cero clientes antes de corregir. Corrección genera v2 nueva y Éxito | Nueva: SC-000006/7, captura y rechazoAntes en evidencia. GET 200 del recibo rechazado conserva Fallo |
+| AC-05 Recuperación controlada | Pérdida tras commit: consultar recupera Éxito con un envío, sin PUT adicional ni reescritura. Corte antes de llegar: GET 404 y recuperación con UUID, versión y bytes originales, dos envíos, una fila y un recibo | Nueva: SC-000008/9, hashes y SQL antes/después. Límite de tres, reservas y respuestas tardías: 38 pruebas Apex previas conservadas; no se repiten fixtures |
+| AC-06 Permisos | Comercial envía; Operaciones consulta y recupera y tiene Enviar deshabilitado con motivo; sin permiso no accede a la aplicación. Seguimiento sin edición de negocio | Nueva: tres sesiones ordinarias y perfil Platform estándar. Métodos invocados desde UI; negativas de invocación directa, retirada y FLS conservadas en pruebas Apex previas. Account interno ReadWrite: sin atribuir denegación entre propietarios bajo Private |
+| AC-07 Estados visibles | Pendiente, Éxito, Fallo y Resultado desconocido observados, con referencia, UUID, versión, diagnóstico y motivos. Filtros por estado/cuenta, actualización, páginas 20 + 2 sin duplicados y regreso a la primera | Nueva: capturas y DTO. Enter en Enviar y consulta; Tab desde Aplicar filtros a Actualizar estado. Etiquetas principales comprobadas; sin auditoría WCAG completa ni lector de pantalla |
 
-V1 permanece abierta por los límites funcionales y visuales indicados. Una ejecución desde Anonymous Apex como cuenta técnica no equivale a una sesión comercial ordinaria.
+## Comprobaciones nuevas y conservación
 
-## Continuidad
+12/12 pruebas PostgreSQL correctas en base vacía aislada. Compilación, instalación de dependencias, migración, demo y reinicio ejecutados. Puerto de otro clúster rechazado antes de crear bases; .env existente conservado. Correcciones limitadas a cuatro scripts locales: parámetros de puertos, identidad del clúster, PORT de demo y huella de cuerpos del arnés. Sin cambios de contrato, Apex, LWC o dependencias.
 
-La API normal está restaurada en loopback:3008; PostgreSQL permanece en loopback:55438. El arnés de fallos está retirado. El túnel autorizado conserva su proceso temporal hacia la API normal; deja de funcionar al detenerlo o reiniciar el equipo. La URL y los parámetros privados de SC_Clientes no se versionan.
+Recuperación Metadata API satisfactoria y trece archivos de clases/LWC coincidentes tras normalizar saltos de línea y espacios de extremos. Sin validación, despliegue o suite Apex nuevos; se conserva el 38/38 de [entrega 3](evidencias/ENTREGA-3.md). No se realizó una instalación Salesforce en una org vacía.
 
-SC_ClientesExterna, su principal Demo y SC_Clientes están configurados privadamente. SC_Credencial y la aplicación están instalados; es necesario asignar los conjuntos adecuados a las identidades que deban utilizar la aplicación. La cuenta técnica ya no conserva las tres asignaciones temporales de demo.
+Se conservan cinco cuentas nuevas, dieciocho solicitudes y veinticuatro actuaciones de entrega 4. PostgreSQL conserva cinco filas cliente y dieciocho recibos nuevos: catorce aplicaciones, un rechazo de datos y tres rechazos de versión antigua. Histórico SQL de entrega 3 contrastado sin diferencias, incluidos xmin, ctid y fecha. No se borraron cuentas ni recibos.
 
-Se conservan tres cuentas ficticias de Salesforce, cuatro solicitudes, nueve actuaciones y los datos PostgreSQL, además del histórico anterior. No se ejecutó staging, commit ni push. La evolución posterior no requiere reinstalar esta entrega por continuidad.
+## Estado al terminar
+
+Arnés retirado, API normal en loopback:3008, PostgreSQL principal en loopback:55438 y túnel temporal autorizado activo. Copia aislada detenida sin borrar su base. URL y parámetros privados excluidos de Git. Las tres identidades nuevas quedaron desactivadas y las licencias Platform volvieron a 3/6; la cuenta técnica conserva cero asignaciones SC. Sin cambios de perfiles, OWD ni políticas globales. La sesión de navegador preexistente se conserva.
+
+[Evidencia técnica](evidencias/ENTREGA-4.json), [recorrido y capturas](evidencias/ENTREGA-4.md), [demo y material profesional](ENTREGA-V1.md).

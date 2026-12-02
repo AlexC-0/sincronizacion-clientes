@@ -2,7 +2,7 @@ import { randomUUID, randomInt } from 'node:crypto';
 import { mkdir, writeFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import pg from 'pg';
-const base = process.env.API_URL ?? 'http://127.0.0.1:3008';
+const base = process.env.API_URL ?? ('http://127.0.0.1:' + (process.env.PORT ?? '3008'));
 if (!process.env.API_TOKEN || !process.env.DATABASE_URL) throw new Error('Faltan API_TOKEN o DATABASE_URL');
 const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL });
 const accountId = '001' + Array.from({length:12}, () => randomInt(10)).join('') + 'AAA';

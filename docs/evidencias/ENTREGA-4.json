@@ -1,0 +1,1172 @@
+{
+  "fecha": "2026-12-02",
+  "referencia": "0edcfa3 + cambios locales Entrega 4",
+  "orgId": "00Dg700000R6f8zEAB",
+  "recorrido": "UI de usuarios ordinarios -> Queueable -> Named Credential -> HTTPS temporal -> API local -> PostgreSQL",
+  "usuarios": [
+    {
+      "rol": "comercial",
+      "username": "sc.e4.comercial.1796224198038@example.invalid",
+      "id": "005g700000IttzDAAR"
+    },
+    {
+      "rol": "operaciones",
+      "username": "sc.e4.operaciones.1796224198038@example.invalid",
+      "id": "005g700000IttzEAAR"
+    },
+    {
+      "rol": "sinpermiso",
+      "username": "sc.e4.sinpermiso.1796224198038@example.invalid",
+      "id": "005g700000IttzFAAR"
+    }
+  ],
+  "perfil": "Usuario de Platform estándar",
+  "configuracion": {
+    "AccountInterno": "ReadWrite",
+    "perfilesModificados": 0,
+    "OWDModificado": false,
+    "desplieguesNuevos": 0
+  },
+  "ui": {
+    "names": {
+      "normal": "SC E4 Alta ficticia 1796224815682",
+      "rechazo": "SC E4 rechazo ficticio 1796225199551",
+      "perdida": "SC E4 perdida ficticio 1796225412729",
+      "sinLlegada": "SC E4 sinLlegada ficticio 1796225523353",
+      "paginacion": "SC E4 paginacion ficticio 1796226483571"
+    },
+    "normalId": "001g700001PpVu5AAF",
+    "normalV1": "456c6e0f-a271-4d1d-ace6-8f8048d2103e",
+    "normalV2": "56c81a91-d00a-4caa-9020-1b9de8e212b8",
+    "rechazoId": "001g700001PpF1KAAV",
+    "rechazoV1": "0cbd8d83-18e2-416d-b957-bccbb748d838",
+    "rechazoV2": "90b817a1-d170-42ec-a8b9-84419f098994",
+    "perdidaId": "001g700001PpjLxAAJ",
+    "sinLlegadaId": "001g700001PpsKPAAZ",
+    "perdidaV1": "32e68d82-ff7d-40a0-a908-45f16545b32d",
+    "perdidaReferencia": "SC-000008",
+    "sinLlegadaV1": "f6b1ffbd-194a-493e-acde-30ed521bf049",
+    "sinLlegadaReferencia": "SC-000009",
+    "perdidaRecuperadaUI": true,
+    "sinLlegadaRecuperadaUI": true,
+    "paginacionId": "001g700001PqpM5AAJ",
+    "paginacion": [
+      {
+        "version": 1,
+        "uuid": "3c472b01-25b2-4398-ab34-e4ceec0a9596",
+        "referencia": "SC-000010"
+      },
+      {
+        "version": 2,
+        "uuid": "701abafd-191f-4363-88de-2f904e821b9c",
+        "referencia": "SC-000011"
+      },
+      {
+        "version": 3,
+        "uuid": "44d4b8f2-bdc9-47dd-b52a-24bf155c7249",
+        "referencia": "SC-000012"
+      },
+      {
+        "version": 4,
+        "uuid": "e10ab695-3786-4e2a-8fcd-5eab45f086fe",
+        "referencia": "SC-000013"
+      },
+      {
+        "version": 5,
+        "uuid": "02d21a94-5ee5-4313-be32-c8379875ccd2",
+        "referencia": "SC-000014"
+      },
+      {
+        "version": 6,
+        "uuid": "66113025-1459-4e55-ad5c-87ff82f33af0",
+        "referencia": "SC-000015"
+      },
+      {
+        "version": 7,
+        "uuid": "3431b4d4-dda4-40dd-9476-cedfc28948c5",
+        "referencia": "SC-000016"
+      },
+      {
+        "version": 8,
+        "uuid": "2c61b150-dbdc-4991-acde-cba6a16cf6a7",
+        "referencia": "SC-000017"
+      },
+      {
+        "version": 9,
+        "uuid": "d17c69cb-d2e2-4030-8715-1e433aec35af",
+        "referencia": "SC-000018"
+      },
+      {
+        "version": 10,
+        "uuid": "9df2178a-3465-447e-bcde-8a5899c51ec3",
+        "referencia": "SC-000019"
+      },
+      {
+        "version": 11,
+        "uuid": "2b3158f4-5e24-4a87-94ea-3ac8a201b0f5",
+        "referencia": "SC-000020"
+      },
+      {
+        "version": 12,
+        "uuid": "33deae78-ecf4-4f67-b2ec-9a79b40348f3",
+        "referencia": "SC-000021"
+      }
+    ],
+    "paginacionVisual": {
+      "primera": 20,
+      "segunda": 2,
+      "totalDistintos": 22,
+      "anteriorRestaurada": true
+    }
+  },
+  "clientes": [
+    {
+      "org_id": "00Dg700000R6f8zEAB",
+      "account_id": "001g700001PpF1KAAV",
+      "version": 2,
+      "telefono": "+34 900 000 402",
+      "operacion_id": "90b817a1-d170-42ec-a8b9-84419f098994",
+      "actualizado_en": "2026-12-02T15:29:15.611Z",
+      "xmin": "986",
+      "ctid": "(0,11)"
+    },
+    {
+      "org_id": "00Dg700000R6f8zEAB",
+      "account_id": "001g700001PpVu5AAF",
+      "version": 2,
+      "telefono": null,
+      "operacion_id": "56c81a91-d00a-4caa-9020-1b9de8e212b8",
+      "actualizado_en": "2026-12-02T15:23:47.207Z",
+      "xmin": "984",
+      "ctid": "(0,10)"
+    },
+    {
+      "org_id": "00Dg700000R6f8zEAB",
+      "account_id": "001g700001PpjLxAAJ",
+      "version": 1,
+      "telefono": "+34 900 000 403",
+      "operacion_id": "32e68d82-ff7d-40a0-a908-45f16545b32d",
+      "actualizado_en": "2026-12-02T15:44:09.944Z",
+      "xmin": "987",
+      "ctid": "(0,12)"
+    },
+    {
+      "org_id": "00Dg700000R6f8zEAB",
+      "account_id": "001g700001PpsKPAAZ",
+      "version": 1,
+      "telefono": "+34 900 000 404",
+      "operacion_id": "f6b1ffbd-194a-493e-acde-30ed521bf049",
+      "actualizado_en": "2026-12-02T15:47:16.210Z",
+      "xmin": "988",
+      "ctid": "(0,13)"
+    },
+    {
+      "org_id": "00Dg700000R6f8zEAB",
+      "account_id": "001g700001PqpM5AAJ",
+      "version": 12,
+      "telefono": "+34 900 000 421",
+      "operacion_id": "33deae78-ecf4-4f67-b2ec-9a79b40348f3",
+      "actualizado_en": "2026-12-02T15:48:30.686Z",
+      "xmin": "999",
+      "ctid": "(0,22)"
+    }
+  ],
+  "operaciones": [
+    {
+      "operacion_id": "456c6e0f-a271-4d1d-ace6-8f8048d2103e",
+      "http_status": 200,
+      "recibo": {
+        "orgId": "00Dg700000R6f8zEAB",
+        "codigo": "APLICADA",
+        "estado": "aplicada",
+        "version": 1,
+        "accountId": "001g700001PpVu5AAF",
+        "operacionId": "456c6e0f-a271-4d1d-ace6-8f8048d2103e",
+        "registradoEn": "2026-12-02T15:21:55.617Z"
+      },
+      "contenidoSha256": "d55b152cad613fdcfcc8ad286ccbf3deab86dcb0d11e006e2ca22c09e21c37dd"
+    },
+    {
+      "operacion_id": "56c81a91-d00a-4caa-9020-1b9de8e212b8",
+      "http_status": 200,
+      "recibo": {
+        "orgId": "00Dg700000R6f8zEAB",
+        "codigo": "APLICADA",
+        "estado": "aplicada",
+        "version": 2,
+        "accountId": "001g700001PpVu5AAF",
+        "operacionId": "56c81a91-d00a-4caa-9020-1b9de8e212b8",
+        "registradoEn": "2026-12-02T15:23:47.196Z"
+      },
+      "contenidoSha256": "ad5529e35b8418f02b7ca3151070af37e1b1d95180b237fa69c9477d142d3a0c"
+    },
+    {
+      "operacion_id": "0cbd8d83-18e2-416d-b957-bccbb748d838",
+      "http_status": 422,
+      "recibo": {
+        "campo": "telefono",
+        "orgId": "00Dg700000R6f8zEAB",
+        "codigo": "DATOS_INVALIDOS",
+        "estado": "rechazada",
+        "version": 1,
+        "accountId": "001g700001PpF1KAAV",
+        "operacionId": "0cbd8d83-18e2-416d-b957-bccbb748d838",
+        "registradoEn": "2026-12-02T15:26:51.510Z"
+      },
+      "contenidoSha256": "440a6690df4516b89ff4b458eccd9e39e8faf2f4fadefdfbbd26a85ab07337c4"
+    },
+    {
+      "operacion_id": "90b817a1-d170-42ec-a8b9-84419f098994",
+      "http_status": 200,
+      "recibo": {
+        "orgId": "00Dg700000R6f8zEAB",
+        "codigo": "APLICADA",
+        "estado": "aplicada",
+        "version": 2,
+        "accountId": "001g700001PpF1KAAV",
+        "operacionId": "90b817a1-d170-42ec-a8b9-84419f098994",
+        "registradoEn": "2026-12-02T15:29:15.596Z"
+      },
+      "contenidoSha256": "0955efa7d64a7ee8ce6c986d2ef7ec6ac303aca0651d5cda78c24d871c382bd7"
+    },
+    {
+      "operacion_id": "32e68d82-ff7d-40a0-a908-45f16545b32d",
+      "http_status": 200,
+      "recibo": {
+        "orgId": "00Dg700000R6f8zEAB",
+        "codigo": "APLICADA",
+        "estado": "aplicada",
+        "version": 1,
+        "accountId": "001g700001PpjLxAAJ",
+        "operacionId": "32e68d82-ff7d-40a0-a908-45f16545b32d",
+        "registradoEn": "2026-12-02T15:44:09.925Z"
+      },
+      "contenidoSha256": "d0b65626ae36d0f1c18ce00cd769df4227e87863281f8ecef99d136daee7618b"
+    },
+    {
+      "operacion_id": "f6b1ffbd-194a-493e-acde-30ed521bf049",
+      "http_status": 200,
+      "recibo": {
+        "orgId": "00Dg700000R6f8zEAB",
+        "codigo": "APLICADA",
+        "estado": "aplicada",
+        "version": 1,
+        "accountId": "001g700001PpsKPAAZ",
+        "operacionId": "f6b1ffbd-194a-493e-acde-30ed521bf049",
+        "registradoEn": "2026-12-02T15:47:16.201Z"
+      },
+      "contenidoSha256": "eeaa6305cbe7b940bb3cff6b42774b3c7c87cba541e04bbed2f025bb8f26e620"
+    },
+    {
+      "operacion_id": "3c472b01-25b2-4398-ab34-e4ceec0a9596",
+      "http_status": 200,
+      "recibo": {
+        "orgId": "00Dg700000R6f8zEAB",
+        "codigo": "APLICADA",
+        "estado": "aplicada",
+        "version": 1,
+        "accountId": "001g700001PqpM5AAJ",
+        "operacionId": "3c472b01-25b2-4398-ab34-e4ceec0a9596",
+        "registradoEn": "2026-12-02T15:48:08.901Z"
+      },
+      "contenidoSha256": "3845385abcdd693fba677eadb3acef681e36703781cef380a69eeaeb9fede068"
+    },
+    {
+      "operacion_id": "701abafd-191f-4363-88de-2f904e821b9c",
+      "http_status": 200,
+      "recibo": {
+        "orgId": "00Dg700000R6f8zEAB",
+        "codigo": "APLICADA",
+        "estado": "aplicada",
+        "version": 2,
+        "accountId": "001g700001PqpM5AAJ",
+        "operacionId": "701abafd-191f-4363-88de-2f904e821b9c",
+        "registradoEn": "2026-12-02T15:48:09.572Z"
+      },
+      "contenidoSha256": "de1d27be93bea9fb9c8883144122dc22bf193d21a1176efd8fafed2e9b61e18e"
+    },
+    {
+      "operacion_id": "e10ab695-3786-4e2a-8fcd-5eab45f086fe",
+      "http_status": 200,
+      "recibo": {
+        "orgId": "00Dg700000R6f8zEAB",
+        "codigo": "APLICADA",
+        "estado": "aplicada",
+        "version": 4,
+        "accountId": "001g700001PqpM5AAJ",
+        "operacionId": "e10ab695-3786-4e2a-8fcd-5eab45f086fe",
+        "registradoEn": "2026-12-02T15:48:13.389Z"
+      },
+      "contenidoSha256": "48262d862f0da0bd241c48ed4d36d17773505e872df9cb6f7dbcb5bc78f66ffc"
+    },
+    {
+      "operacion_id": "02d21a94-5ee5-4313-be32-c8379875ccd2",
+      "http_status": 200,
+      "recibo": {
+        "orgId": "00Dg700000R6f8zEAB",
+        "codigo": "APLICADA",
+        "estado": "aplicada",
+        "version": 5,
+        "accountId": "001g700001PqpM5AAJ",
+        "operacionId": "02d21a94-5ee5-4313-be32-c8379875ccd2",
+        "registradoEn": "2026-12-02T15:48:15.623Z"
+      },
+      "contenidoSha256": "37c72f61052d445b90f7ba7560d820c1a50e5ea4da67d19ab79cd23cd76501ac"
+    },
+    {
+      "operacion_id": "66113025-1459-4e55-ad5c-87ff82f33af0",
+      "http_status": 200,
+      "recibo": {
+        "orgId": "00Dg700000R6f8zEAB",
+        "codigo": "APLICADA",
+        "estado": "aplicada",
+        "version": 6,
+        "accountId": "001g700001PqpM5AAJ",
+        "operacionId": "66113025-1459-4e55-ad5c-87ff82f33af0",
+        "registradoEn": "2026-12-02T15:48:18.016Z"
+      },
+      "contenidoSha256": "4d3bb9cde2ed6c2ec29a055875ce0e7fede69bbc41c691081662cc8118ca71a8"
+    },
+    {
+      "operacion_id": "44d4b8f2-bdc9-47dd-b52a-24bf155c7249",
+      "http_status": 409,
+      "recibo": {
+        "orgId": "00Dg700000R6f8zEAB",
+        "codigo": "VERSION_ANTIGUA",
+        "estado": "rechazada",
+        "version": 3,
+        "accountId": "001g700001PqpM5AAJ",
+        "operacionId": "44d4b8f2-bdc9-47dd-b52a-24bf155c7249",
+        "registradoEn": "2026-12-02T15:48:20.547Z"
+      },
+      "contenidoSha256": "cded1f32c0aec0a1aa463f9ea3c1126ef8c54fab075518e9c6a1d940f613a793"
+    },
+    {
+      "operacion_id": "2c61b150-dbdc-4991-acde-cba6a16cf6a7",
+      "http_status": 200,
+      "recibo": {
+        "orgId": "00Dg700000R6f8zEAB",
+        "codigo": "APLICADA",
+        "estado": "aplicada",
+        "version": 8,
+        "accountId": "001g700001PqpM5AAJ",
+        "operacionId": "2c61b150-dbdc-4991-acde-cba6a16cf6a7",
+        "registradoEn": "2026-12-02T15:48:22.075Z"
+      },
+      "contenidoSha256": "c740fee66340d7f9973af1c6adae7630a2e98f8589aa21242ec66b6b98b46f54"
+    },
+    {
+      "operacion_id": "3431b4d4-dda4-40dd-9476-cedfc28948c5",
+      "http_status": 409,
+      "recibo": {
+        "orgId": "00Dg700000R6f8zEAB",
+        "codigo": "VERSION_ANTIGUA",
+        "estado": "rechazada",
+        "version": 7,
+        "accountId": "001g700001PqpM5AAJ",
+        "operacionId": "3431b4d4-dda4-40dd-9476-cedfc28948c5",
+        "registradoEn": "2026-12-02T15:48:24.270Z"
+      },
+      "contenidoSha256": "4af7a2f0b648504541564ed6a44d3a449fdc888187328638ff9ac59d22235691"
+    },
+    {
+      "operacion_id": "9df2178a-3465-447e-bcde-8a5899c51ec3",
+      "http_status": 200,
+      "recibo": {
+        "orgId": "00Dg700000R6f8zEAB",
+        "codigo": "APLICADA",
+        "estado": "aplicada",
+        "version": 10,
+        "accountId": "001g700001PqpM5AAJ",
+        "operacionId": "9df2178a-3465-447e-bcde-8a5899c51ec3",
+        "registradoEn": "2026-12-02T15:48:26.269Z"
+      },
+      "contenidoSha256": "3ebccf79f18c2d7b639e049f4ea68a5cefcfe2f3b698575665b49d094d5dcfba"
+    },
+    {
+      "operacion_id": "2b3158f4-5e24-4a87-94ea-3ac8a201b0f5",
+      "http_status": 200,
+      "recibo": {
+        "orgId": "00Dg700000R6f8zEAB",
+        "codigo": "APLICADA",
+        "estado": "aplicada",
+        "version": 11,
+        "accountId": "001g700001PqpM5AAJ",
+        "operacionId": "2b3158f4-5e24-4a87-94ea-3ac8a201b0f5",
+        "registradoEn": "2026-12-02T15:48:28.204Z"
+      },
+      "contenidoSha256": "51635e5e17c95dabe681fc7d2dd7fcdb0bc51e13f71efc01b657f3488b09353a"
+    },
+    {
+      "operacion_id": "33deae78-ecf4-4f67-b2ec-9a79b40348f3",
+      "http_status": 200,
+      "recibo": {
+        "orgId": "00Dg700000R6f8zEAB",
+        "codigo": "APLICADA",
+        "estado": "aplicada",
+        "version": 12,
+        "accountId": "001g700001PqpM5AAJ",
+        "operacionId": "33deae78-ecf4-4f67-b2ec-9a79b40348f3",
+        "registradoEn": "2026-12-02T15:48:30.682Z"
+      },
+      "contenidoSha256": "81500f54b6e0b3e57c56d4e55f3a67b6ae7563bb43a688e5706247f6c1a707e3"
+    },
+    {
+      "operacion_id": "d17c69cb-d2e2-4030-8715-1e433aec35af",
+      "http_status": 409,
+      "recibo": {
+        "orgId": "00Dg700000R6f8zEAB",
+        "codigo": "VERSION_ANTIGUA",
+        "estado": "rechazada",
+        "version": 9,
+        "accountId": "001g700001PqpM5AAJ",
+        "operacionId": "d17c69cb-d2e2-4030-8715-1e433aec35af",
+        "registradoEn": "2026-12-02T15:48:30.906Z"
+      },
+      "contenidoSha256": "30c137e970fd03b1a7e555580f0f1485a8d3e64955ea6e87468b378015e48417"
+    }
+  ],
+  "detalles": [
+    {
+      "historial": [
+        {
+          "Id": "a07g700001G5Cn0AAF",
+          "Name": "INT-000010",
+          "Fecha__c": "2026-12-02T15:21:54.000Z",
+          "Tipo__c": "Envio",
+          "Estado__c": "Exito",
+          "Codigo__c": "APLICADA",
+          "Diagnostico__c": "Recibo de aplicación confirmado.",
+          "HttpStatus__c": 200,
+          "Enviado__c": true
+        },
+        {
+          "Id": "a07g700001G56j3AAB",
+          "Name": "INT-000012",
+          "Fecha__c": "2026-12-02T15:25:55.000Z",
+          "Tipo__c": "Consulta",
+          "Estado__c": "Exito",
+          "Codigo__c": "APLICADA",
+          "Diagnostico__c": "Recibo de aplicación confirmado.",
+          "HttpStatus__c": 200,
+          "Enviado__c": false
+        }
+      ],
+      "masHistorial": false,
+      "solicitud": {
+        "cliente": "SC E4 Alta ficticia 1796224815682",
+        "codigo": "APLICADA",
+        "cuentaId": "001g700001PpVu5AAF",
+        "cupos": 1,
+        "diagnostico": "Recibo de aplicación confirmado.",
+        "envios": 1,
+        "estado": "Exito",
+        "id": "a08g700004KdRsPAAV",
+        "motivoRecuperacion": "El resultado es definitivo; una corrección requiere una nueva modificación comercial.",
+        "operacionId": "456c6e0f-a271-4d1d-ace6-8f8048d2103e",
+        "puedeConsultar": true,
+        "puedeRecuperar": false,
+        "referencia": "SC-000004",
+        "trabajo": "Sin trabajo activo",
+        "version": 1
+      }
+    },
+    {
+      "historial": [
+        {
+          "Id": "a07g700001G51OYAAZ",
+          "Name": "INT-000011",
+          "Fecha__c": "2026-12-02T15:23:39.000Z",
+          "Tipo__c": "Envio",
+          "Estado__c": "Exito",
+          "Codigo__c": "APLICADA",
+          "Diagnostico__c": "Recibo de aplicación confirmado.",
+          "HttpStatus__c": 200,
+          "Enviado__c": true
+        }
+      ],
+      "masHistorial": false,
+      "solicitud": {
+        "cliente": "SC E4 Alta ficticia 1796224815682",
+        "codigo": "APLICADA",
+        "cuentaId": "001g700001PpVu5AAF",
+        "cupos": 1,
+        "diagnostico": "Recibo de aplicación confirmado.",
+        "envios": 1,
+        "estado": "Exito",
+        "id": "a08g700004KdVHhAAN",
+        "motivoRecuperacion": "El resultado es definitivo; una corrección requiere una nueva modificación comercial.",
+        "operacionId": "56c81a91-d00a-4caa-9020-1b9de8e212b8",
+        "puedeConsultar": true,
+        "puedeRecuperar": false,
+        "referencia": "SC-000005",
+        "trabajo": "Sin trabajo activo",
+        "version": 2
+      }
+    },
+    {
+      "historial": [
+        {
+          "Id": "a07g700001G4FlVAAV",
+          "Name": "INT-000013",
+          "Fecha__c": "2026-12-02T15:26:42.000Z",
+          "Tipo__c": "Envio",
+          "Estado__c": "Fallo",
+          "Codigo__c": "DATOS_INVALIDOS",
+          "Diagnostico__c": "La instantánea no cumple el contrato. Campo: telefono.",
+          "HttpStatus__c": 422,
+          "Enviado__c": true
+        },
+        {
+          "Id": "a07g700001G3ZrLAAV",
+          "Name": "INT-000014",
+          "Fecha__c": "2026-12-02T15:28:32.000Z",
+          "Tipo__c": "Consulta",
+          "Estado__c": "Fallo",
+          "Codigo__c": "DATOS_INVALIDOS",
+          "Diagnostico__c": "La instantánea no cumple el contrato. Campo: telefono.",
+          "HttpStatus__c": 200,
+          "Enviado__c": false
+        }
+      ],
+      "masHistorial": false,
+      "solicitud": {
+        "cliente": "SC E4 rechazo ficticio 1796225199551",
+        "codigo": "DATOS_INVALIDOS",
+        "cuentaId": "001g700001PpF1KAAV",
+        "cupos": 1,
+        "diagnostico": "La instantánea no cumple el contrato. Campo: telefono.",
+        "envios": 1,
+        "estado": "Fallo",
+        "id": "a08g700004KdcizAAB",
+        "motivoRecuperacion": "El resultado es definitivo; una corrección requiere una nueva modificación comercial.",
+        "operacionId": "0cbd8d83-18e2-416d-b957-bccbb748d838",
+        "puedeConsultar": true,
+        "puedeRecuperar": false,
+        "referencia": "SC-000006",
+        "trabajo": "Sin trabajo activo",
+        "version": 1
+      }
+    },
+    {
+      "historial": [
+        {
+          "Id": "a07g700001G1SPKAA3",
+          "Name": "INT-000015",
+          "Fecha__c": "2026-12-02T15:29:14.000Z",
+          "Tipo__c": "Envio",
+          "Estado__c": "Exito",
+          "Codigo__c": "APLICADA",
+          "Diagnostico__c": "Recibo de aplicación confirmado.",
+          "HttpStatus__c": 200,
+          "Enviado__c": true
+        }
+      ],
+      "masHistorial": false,
+      "solicitud": {
+        "cliente": "SC E4 rechazo ficticio 1796225199551",
+        "codigo": "APLICADA",
+        "cuentaId": "001g700001PpF1KAAV",
+        "cupos": 1,
+        "diagnostico": "Recibo de aplicación confirmado.",
+        "envios": 1,
+        "estado": "Exito",
+        "id": "a08g700004KdigLAAR",
+        "motivoRecuperacion": "El resultado es definitivo; una corrección requiere una nueva modificación comercial.",
+        "operacionId": "90b817a1-d170-42ec-a8b9-84419f098994",
+        "puedeConsultar": true,
+        "puedeRecuperar": false,
+        "referencia": "SC-000007",
+        "trabajo": "Sin trabajo activo",
+        "version": 2
+      }
+    },
+    {
+      "historial": [
+        {
+          "Id": "a07g700001G4yfSAAR",
+          "Name": "INT-000016",
+          "Fecha__c": "2026-12-02T15:44:08.000Z",
+          "Tipo__c": "Envio",
+          "Estado__c": "Desconocido",
+          "Codigo__c": "RESPUESTA_INCOHERENTE",
+          "Diagnostico__c": "La respuesta no confirma la operación conservada.",
+          "HttpStatus__c": 502,
+          "Enviado__c": true
+        },
+        {
+          "Id": "a07g700001G4R5UAAV",
+          "Name": "INT-000018",
+          "Fecha__c": "2026-12-02T15:46:41.000Z",
+          "Tipo__c": "Consulta",
+          "Estado__c": "Exito",
+          "Codigo__c": "APLICADA",
+          "Diagnostico__c": "Recibo de aplicación confirmado.",
+          "HttpStatus__c": 200,
+          "Enviado__c": false
+        }
+      ],
+      "masHistorial": false,
+      "solicitud": {
+        "cliente": "SC E4 perdida ficticio 1796225412729",
+        "codigo": "APLICADA",
+        "cuentaId": "001g700001PpjLxAAJ",
+        "cupos": 1,
+        "diagnostico": "Recibo de aplicación confirmado.",
+        "envios": 1,
+        "estado": "Exito",
+        "id": "a08g700004KeJzFAAV",
+        "motivoRecuperacion": "El resultado es definitivo; una corrección requiere una nueva modificación comercial.",
+        "operacionId": "32e68d82-ff7d-40a0-a908-45f16545b32d",
+        "puedeConsultar": true,
+        "puedeRecuperar": false,
+        "referencia": "SC-000008",
+        "trabajo": "Sin trabajo activo",
+        "version": 1
+      }
+    },
+    {
+      "historial": [
+        {
+          "Id": "a07g700001G5CyOAAV",
+          "Name": "INT-000021",
+          "Fecha__c": "2026-12-02T15:47:15.000Z",
+          "Tipo__c": "Envio",
+          "Estado__c": "Exito",
+          "Codigo__c": "APLICADA",
+          "Diagnostico__c": "Recibo de aplicación confirmado.",
+          "HttpStatus__c": 200,
+          "Enviado__c": true
+        },
+        {
+          "Id": "a07g700001G56b7AAB",
+          "Name": "INT-000017",
+          "Fecha__c": "2026-12-02T15:44:12.000Z",
+          "Tipo__c": "Envio",
+          "Estado__c": "Desconocido",
+          "Codigo__c": "RESPUESTA_INCOHERENTE",
+          "Diagnostico__c": "La respuesta no confirma la operación conservada.",
+          "HttpStatus__c": 502,
+          "Enviado__c": true
+        },
+        {
+          "Id": "a07g700001G55IQAAZ",
+          "Name": "INT-000019",
+          "Fecha__c": "2026-12-02T15:47:10.000Z",
+          "Tipo__c": "Consulta",
+          "Estado__c": "Desconocido",
+          "Codigo__c": "OPERACION_NO_ENCONTRADA",
+          "Diagnostico__c": "No se encontró el recibo; cualquier reenvío conservará UUID, versión e instantánea.",
+          "HttpStatus__c": 404,
+          "Enviado__c": false
+        },
+        {
+          "Id": "a07g700001G3vVBAAZ",
+          "Name": "INT-000020",
+          "Fecha__c": "2026-12-02T15:47:14.000Z",
+          "Tipo__c": "Consulta",
+          "Estado__c": "Desconocido",
+          "Codigo__c": "OPERACION_NO_ENCONTRADA",
+          "Diagnostico__c": "No se encontró el recibo; cualquier reenvío conservará UUID, versión e instantánea.",
+          "HttpStatus__c": 404,
+          "Enviado__c": false
+        }
+      ],
+      "masHistorial": false,
+      "solicitud": {
+        "cliente": "SC E4 sinLlegada ficticio 1796225523353",
+        "codigo": "APLICADA",
+        "cuentaId": "001g700001PpsKPAAZ",
+        "cupos": 2,
+        "diagnostico": "Recibo de aplicación confirmado.",
+        "envios": 2,
+        "estado": "Exito",
+        "id": "a08g700004KeK2TAAV",
+        "motivoRecuperacion": "El resultado es definitivo; una corrección requiere una nueva modificación comercial.",
+        "operacionId": "f6b1ffbd-194a-493e-acde-30ed521bf049",
+        "puedeConsultar": true,
+        "puedeRecuperar": false,
+        "referencia": "SC-000009",
+        "trabajo": "Sin trabajo activo",
+        "version": 1
+      }
+    }
+  ],
+  "auditoriaRecuperacion": [
+    {
+      "fecha": "2026-12-02T15:44:09.970Z",
+      "uuid": "32e68d82-ff7d-40a0-a908-45f16545b32d",
+      "method": "PUT",
+      "status": 200,
+      "action": "respuesta_origen",
+      "requestSha256": "42fd158a1a26c03f1d4cf4309076fb133b92db2f92261ff75a5e7f8282c15278"
+    },
+    {
+      "fecha": "2026-12-02T15:44:09.977Z",
+      "uuid": "32e68d82-ff7d-40a0-a908-45f16545b32d",
+      "method": "PUT",
+      "action": "corte_despues_commit",
+      "requestSha256": "42fd158a1a26c03f1d4cf4309076fb133b92db2f92261ff75a5e7f8282c15278",
+      "recibo": {
+        "orgId": "00Dg700000R6f8zEAB",
+        "codigo": "APLICADA",
+        "estado": "aplicada",
+        "version": 1,
+        "accountId": "001g700001PpjLxAAJ",
+        "operacionId": "32e68d82-ff7d-40a0-a908-45f16545b32d",
+        "registradoEn": "2026-12-02T15:44:09.925Z"
+      }
+    },
+    {
+      "fecha": "2026-12-02T15:44:17.055Z",
+      "uuid": "f6b1ffbd-194a-493e-acde-30ed521bf049",
+      "method": "PUT",
+      "action": "corte_antes_de_llegar",
+      "requestSha256": "e0663ffc934529f070ac42b598b17f11f6c848cc060f1c7daa2bdfd2c40d01b6",
+      "recibos": 0
+    },
+    {
+      "fecha": "2026-12-02T15:46:42.681Z",
+      "uuid": "32e68d82-ff7d-40a0-a908-45f16545b32d",
+      "method": "GET",
+      "status": 200,
+      "action": "respuesta_origen"
+    },
+    {
+      "fecha": "2026-12-02T15:47:11.208Z",
+      "uuid": "f6b1ffbd-194a-493e-acde-30ed521bf049",
+      "method": "GET",
+      "status": 404,
+      "action": "respuesta_origen"
+    },
+    {
+      "fecha": "2026-12-02T15:47:15.988Z",
+      "uuid": "f6b1ffbd-194a-493e-acde-30ed521bf049",
+      "method": "GET",
+      "status": 404,
+      "action": "respuesta_origen"
+    },
+    {
+      "fecha": "2026-12-02T15:47:16.218Z",
+      "uuid": "f6b1ffbd-194a-493e-acde-30ed521bf049",
+      "method": "PUT",
+      "status": 200,
+      "action": "respuesta_origen",
+      "requestSha256": "e0663ffc934529f070ac42b598b17f11f6c848cc060f1c7daa2bdfd2c40d01b6"
+    }
+  ],
+  "antesRecuperacion": {
+    "perdida": {
+      "org_id": "00Dg700000R6f8zEAB",
+      "account_id": "001g700001PpjLxAAJ",
+      "version": 1,
+      "telefono": "+34 900 000 403",
+      "operacion_id": "32e68d82-ff7d-40a0-a908-45f16545b32d",
+      "actualizado_en": "2026-12-02T15:44:09.944Z",
+      "xmin": "987",
+      "ctid": "(0,12)"
+    },
+    "clienteSinLlegada": 0,
+    "recibos": [
+      {
+        "operacion_id": "32e68d82-ff7d-40a0-a908-45f16545b32d",
+        "recibo": {
+          "orgId": "00Dg700000R6f8zEAB",
+          "codigo": "APLICADA",
+          "estado": "aplicada",
+          "version": 1,
+          "accountId": "001g700001PpjLxAAJ",
+          "operacionId": "32e68d82-ff7d-40a0-a908-45f16545b32d",
+          "registradoEn": "2026-12-02T15:44:09.925Z"
+        }
+      }
+    ],
+    "audit": [
+      {
+        "fecha": "2026-12-02T15:44:09.970Z",
+        "uuid": "32e68d82-ff7d-40a0-a908-45f16545b32d",
+        "method": "PUT",
+        "status": 200,
+        "action": "respuesta_origen",
+        "requestSha256": "42fd158a1a26c03f1d4cf4309076fb133b92db2f92261ff75a5e7f8282c15278"
+      },
+      {
+        "fecha": "2026-12-02T15:44:09.977Z",
+        "uuid": "32e68d82-ff7d-40a0-a908-45f16545b32d",
+        "method": "PUT",
+        "action": "corte_despues_commit",
+        "requestSha256": "42fd158a1a26c03f1d4cf4309076fb133b92db2f92261ff75a5e7f8282c15278",
+        "recibo": {
+          "orgId": "00Dg700000R6f8zEAB",
+          "codigo": "APLICADA",
+          "estado": "aplicada",
+          "version": 1,
+          "accountId": "001g700001PpjLxAAJ",
+          "operacionId": "32e68d82-ff7d-40a0-a908-45f16545b32d",
+          "registradoEn": "2026-12-02T15:44:09.925Z"
+        }
+      },
+      {
+        "fecha": "2026-12-02T15:44:17.055Z",
+        "uuid": "f6b1ffbd-194a-493e-acde-30ed521bf049",
+        "method": "PUT",
+        "action": "corte_antes_de_llegar",
+        "requestSha256": "e0663ffc934529f070ac42b598b17f11f6c848cc060f1c7daa2bdfd2c40d01b6",
+        "recibos": 0
+      }
+    ]
+  },
+  "rechazoAntes": {
+    "clienteRechazado": 0,
+    "recibo": {
+      "operacion_id": "0cbd8d83-18e2-416d-b957-bccbb748d838",
+      "http_status": 422,
+      "recibo": {
+        "campo": "telefono",
+        "orgId": "00Dg700000R6f8zEAB",
+        "codigo": "DATOS_INVALIDOS",
+        "estado": "rechazada",
+        "version": 1,
+        "accountId": "001g700001PpF1KAAV",
+        "operacionId": "0cbd8d83-18e2-416d-b957-bccbb748d838",
+        "registradoEn": "2026-12-02T15:26:51.510Z"
+      }
+    },
+    "normal": {
+      "account_id": "001g700001PpVu5AAF",
+      "version": 2,
+      "telefono": null,
+      "operacion_id": "56c81a91-d00a-4caa-9020-1b9de8e212b8"
+    },
+    "recibosNormal": 2
+  },
+  "comprobaciones": {
+    "normalUnaFilaDosOperaciones": true,
+    "normalVersionDosTelefonoNull": true,
+    "rechazoPersistido": true,
+    "perdidaSinReescritura": true,
+    "perdidaSinSegundoPUT": true,
+    "reenvioMismosBytes": true,
+    "historicoEntrega3SinDiferencias": true,
+    "cuentas": 5,
+    "operaciones": 18,
+    "recibosRechazados": [
+      {
+        "uuid": "0cbd8d83-18e2-416d-b957-bccbb748d838",
+        "codigo": "DATOS_INVALIDOS"
+      },
+      {
+        "uuid": "44d4b8f2-bdc9-47dd-b52a-24bf155c7249",
+        "codigo": "VERSION_ANTIGUA"
+      },
+      {
+        "uuid": "3431b4d4-dda4-40dd-9476-cedfc28948c5",
+        "codigo": "VERSION_ANTIGUA"
+      },
+      {
+        "uuid": "d17c69cb-d2e2-4030-8715-1e433aec35af",
+        "codigo": "VERSION_ANTIGUA"
+      }
+    ],
+    "paginacion": {
+      "primera": 20,
+      "segunda": 2,
+      "totalDistintos": 22,
+      "anteriorRestaurada": true
+    }
+  },
+  "instalacion": {
+    "fuentes": "0edcfa3 + ajustes locales de bootstrap y puerto de demo",
+    "postgresPort": 55448,
+    "apiPort": 3018,
+    "baseInicialVacia": true,
+    "dependenciasInstaladas": true,
+    "migracion": true,
+    "compilacion": true,
+    "pruebas": {
+      "total": 12,
+      "correctas": 12
+    },
+    "demo": {
+      "recorrido": "HTTP local; no es una demo Salesforce",
+      "clientes": [
+        {
+          "org_id": "00D000000000001EAA",
+          "account_id": "001507889005347AAA",
+          "version": 2,
+          "telefono": null,
+          "operacion_id": "0b86597c-657c-49d6-b70f-f833e08f3096"
+        }
+      ],
+      "operaciones": [
+        {
+          "operacion_id": "0daaa549-f7c4-41a1-8f7e-a015d34fe5b2",
+          "recibo": {
+            "orgId": "00D000000000001EAA",
+            "codigo": "APLICADA",
+            "estado": "aplicada",
+            "version": 1,
+            "accountId": "001507889005347AAA",
+            "operacionId": "0daaa549-f7c4-41a1-8f7e-a015d34fe5b2",
+            "registradoEn": "2026-12-02T15:12:35.121Z"
+          }
+        },
+        {
+          "operacion_id": "0b86597c-657c-49d6-b70f-f833e08f3096",
+          "recibo": {
+            "orgId": "00D000000000001EAA",
+            "codigo": "APLICADA",
+            "estado": "aplicada",
+            "version": 2,
+            "accountId": "001507889005347AAA",
+            "operacionId": "0b86597c-657c-49d6-b70f-f833e08f3096",
+            "registradoEn": "2026-12-02T15:12:35.162Z"
+          }
+        }
+      ],
+      "repeticion": "recibo original conservado"
+    },
+    "reinicioEjecutado": true,
+    "variablesExistentesConservadas": true,
+    "puertoDeOtroClusterRechazado": true,
+    "historicoDemoPrincipalConservado": true,
+    "operacionesDeLaCopiaEnBasePrincipal": 0
+  },
+  "metadatos": {
+    "recuperacion": "Metadata API; sin reinstalación",
+    "fuentesComparadas": [
+      {
+        "archivo": "classes/SC_Acceso.cls",
+        "coincide": true,
+        "sha256": "4f0fb4881b2f0c06f47d769ee1ce047741cdf4e82e622f2d2774e23ba6a838c1"
+      },
+      {
+        "archivo": "classes/SC_Control.cls",
+        "coincide": true,
+        "sha256": "2ecc5f471407b6bc404171f4a2f055c87f2f030adb98ba9e64c4f7a9a4757c01"
+      },
+      {
+        "archivo": "classes/SC_Envio.cls",
+        "coincide": true,
+        "sha256": "3d5f02897948020dbb48a235d2fa01f61e638f369dd37082c2e1a8ed48fad873"
+      },
+      {
+        "archivo": "classes/SC_Operaciones.cls",
+        "coincide": true,
+        "sha256": "2e731ecb4320a62be4d6a68f0938d502d50cb1654df9522f25fb4893da4dc38f"
+      },
+      {
+        "archivo": "classes/SC_OperacionesTest.cls",
+        "coincide": true,
+        "sha256": "f25a64b899db698a5207badec1286c1806aa2bda16379fe3e5a7995bb7628253"
+      },
+      {
+        "archivo": "classes/SC_Recibos.cls",
+        "coincide": true,
+        "sha256": "d93eb99df371c88822d1eb3f3253d01a19d118caa6cdd154628afcde937b125c"
+      },
+      {
+        "archivo": "classes/SC_Solicitudes.cls",
+        "coincide": true,
+        "sha256": "939a59c69c3570ebd089e29fb134b8e9f0ee73ff75caf4e5d051b9e220b022e0"
+      },
+      {
+        "archivo": "classes/SC_SolicitudesTest.cls",
+        "coincide": true,
+        "sha256": "102847d48f7f1628bd99e324cc7ba31bcfdfa7a7782fa0a4e56233108bbed685"
+      },
+      {
+        "archivo": "classes/SC_Trabajo.cls",
+        "coincide": true,
+        "sha256": "42521d0917a293047ed9f6327d2e239dae3e9b1dfd7d8b30668b7030fcfb1ad4"
+      },
+      {
+        "archivo": "lwc/scEnviarCliente/scEnviarCliente.html",
+        "coincide": true,
+        "sha256": "05b9353b760f8188765deaf02e2f2c3389764b777758370f74a42eb3961bbd27"
+      },
+      {
+        "archivo": "lwc/scEnviarCliente/scEnviarCliente.js",
+        "coincide": true,
+        "sha256": "37116654f2e73296b41f26fc0be2baec257e85d92e7e762c6c83bd9f1bcf78ff"
+      },
+      {
+        "archivo": "lwc/scOperaciones/scOperaciones.html",
+        "coincide": true,
+        "sha256": "c6ff94bd0292119e1f1f88600652a448c52e2025c9773c3e53c2c41f8d67790c"
+      },
+      {
+        "archivo": "lwc/scOperaciones/scOperaciones.js",
+        "coincide": true,
+        "sha256": "6550727f865b6e45019466b65765a8a240f98a7c9b933777a153252543eb7847"
+      }
+    ]
+  },
+  "capturas": [
+    {
+      "archivo": "docs/evidencias/entrega4/comercial-cuenta.png",
+      "sha256": "7e762799a6525d892481b6a23afcbc72b0c931c6dd982b611e330dd0e4f418e9"
+    },
+    {
+      "archivo": "docs/evidencias/entrega4/comercial-pendiente.png",
+      "sha256": "fb440f9ec26c25bd4971bc80716270726df1f2c4f8f74143f2d166c2233a2e55"
+    },
+    {
+      "archivo": "docs/evidencias/entrega4/comercial-rechazo.png",
+      "sha256": "96f27cbafc0e09176e24f17c48c714af68bb3293c511d88757669e6ab23a12d2"
+    },
+    {
+      "archivo": "docs/evidencias/entrega4/comercial-resultado-v1.png",
+      "sha256": "4d858e7b0b063febb44c1e58e8eff9f4272c449bfab418af1cac8d2f7952bf3f"
+    },
+    {
+      "archivo": "docs/evidencias/entrega4/comercial-v2-repetida.png",
+      "sha256": "412ddaf8c803cdec4047b308ed42ac4003382c603d625952a4d763ba36523928"
+    },
+    {
+      "archivo": "docs/evidencias/entrega4/detalle-perdida-recuperada.png",
+      "sha256": "83412756ad3bd599e65b0ce12d77d5b72df3cc2102578986cf4bc638a1bae5cf"
+    },
+    {
+      "archivo": "docs/evidencias/entrega4/detalle-rechazo-corregido.png",
+      "sha256": "0d9307b6208a2fc82e8c040b6d1e97baa1af7dc565c74e55b923b772d69abf35"
+    },
+    {
+      "archivo": "docs/evidencias/entrega4/detalle-rechazo.png",
+      "sha256": "12ff02aed58268e2b1acf2b2ecf491b8f3e438d7b7898b68ed28412512a62d49"
+    },
+    {
+      "archivo": "docs/evidencias/entrega4/detalle-sin-llegada-recuperada.png",
+      "sha256": "f671bfc8253596121cd75b73f2d1b74710c6ec94796e2246c38d24784d94e88a"
+    },
+    {
+      "archivo": "docs/evidencias/entrega4/detalle-v2-confirmada.png",
+      "sha256": "4a61b011b5bc35274e9d8235af5eddf2fc010dd37ff1e22a53c31b9071c966e6"
+    },
+    {
+      "archivo": "docs/evidencias/entrega4/operaciones-filtro-cuenta.png",
+      "sha256": "a6ee68c7190af9bb458d7341b4d60131d8f5f7e4a9a0a0b38f7cf290603658f2"
+    },
+    {
+      "archivo": "docs/evidencias/entrega4/operaciones-lista.png",
+      "sha256": "82bec95c14b6917b42b86203f325808890af5a507829e5be1ed74d172d31d7a7"
+    },
+    {
+      "archivo": "docs/evidencias/entrega4/operaciones-pagina-1.png",
+      "sha256": "02cbe96df18f0f3f08b15c9417d4cb9ab875ebfff3351550efeac0e1c8dace36"
+    },
+    {
+      "archivo": "docs/evidencias/entrega4/operaciones-pagina-2.png",
+      "sha256": "0649756749b740eb757a3d335d97fcf5f865791e53d513d3c6cf9b4c31d74891"
+    },
+    {
+      "archivo": "docs/evidencias/entrega4/operaciones-perdida-recuperada.png",
+      "sha256": "af4b401e9187744496df1de8aec8c5f6085a967e0a905ba2633b348e3787cd6b"
+    },
+    {
+      "archivo": "docs/evidencias/entrega4/operaciones-rechazo-corregido.png",
+      "sha256": "0aa76bda7eeceea2f595f769399b47ce13ea5406bdf2240eaefa5e4a5687bf66"
+    },
+    {
+      "archivo": "docs/evidencias/entrega4/operaciones-rechazo.png",
+      "sha256": "bc7e90162dca530a50706da8f274265dbe99c2d3ec747ecc2860c14906caf6b6"
+    },
+    {
+      "archivo": "docs/evidencias/entrega4/operaciones-recibo-v1.png",
+      "sha256": "d1def68ec87bd5749e118be7ffd8eab5db830a6722cd3dd873f7e98109128a43"
+    },
+    {
+      "archivo": "docs/evidencias/entrega4/operaciones-resultado-desconocido.png",
+      "sha256": "fbd9158b24037a5a86d8abacf300cc7558707aa98cae5c63c95a6437da5954e6"
+    },
+    {
+      "archivo": "docs/evidencias/entrega4/operaciones-sin-accion-comercial.png",
+      "sha256": "ccc879be839b656c89908f746c39e63dd99acdea44bbdcd69388fd8f3a0f8c63"
+    },
+    {
+      "archivo": "docs/evidencias/entrega4/operaciones-sin-llegada-recuperada.png",
+      "sha256": "d139183c83293d4462a5d5b7047039d95f1c287628e87498ddea291c60c90717"
+    },
+    {
+      "archivo": "docs/evidencias/entrega4/operaciones-sin-recibo.png",
+      "sha256": "7e1ad5b4dcdff3d7f258aca36c699a5393189abe8eb587e158f6cbd4ae11d993"
+    },
+    {
+      "archivo": "docs/evidencias/entrega4/operaciones-v2-confirmada.png",
+      "sha256": "bba3c9fe7ff6172ebb662f353a0807a87528e9dd9da37467b5dec20774ce9731"
+    },
+    {
+      "archivo": "docs/evidencias/entrega4/seguimiento-solo-lectura.png",
+      "sha256": "5cc29983e9b046893b0c7b34574a91f11a2b2f04dfdbeb48da141935fa99322d"
+    },
+    {
+      "archivo": "docs/evidencias/entrega4/sinpermiso-denegacion.png",
+      "sha256": "47dd27a6797d1518e117dcdacb35bfda84c72b5c465c3f92b737483e67f6b798"
+    }
+  ],
+  "limites": [
+    "No se reprodujeron dos clics de usuarios simultáneos; se conserva la evidencia de exclusión y respuesta tardía de las 38 pruebas Apex de Entrega 3.",
+    "Account interno ReadWrite: no se acredita denegación entre propietarios bajo Private.",
+    "Teclado y etiquetas de acciones principales; sin auditoría WCAG completa ni lector de pantalla.",
+    "Instalación local nueva ejecutada; Salesforce contrastado por recuperación, sin instalación en una org vacía.",
+    "Cloudflare Quick Tunnel temporal, sin garantía productiva."
+  ],
+  "cierre": {
+    "usuarios": [
+      {
+        "Id": "005g700000IttzDAAR",
+        "Username": "sc.e4.comercial.1796224198038@example.invalid",
+        "IsActive": false,
+        "ProfileId": "00eg70000099BgnAAE"
+      },
+      {
+        "Id": "005g700000IttzEAAR",
+        "Username": "sc.e4.operaciones.1796224198038@example.invalid",
+        "IsActive": false,
+        "ProfileId": "00eg70000099BgnAAE"
+      },
+      {
+        "Id": "005g700000IttzFAAR",
+        "Username": "sc.e4.sinpermiso.1796224198038@example.invalid",
+        "IsActive": false,
+        "ProfileId": "00eg70000099BgnAAE"
+      }
+    ],
+    "licencias": [
+      {
+        "Name": "Salesforce Platform",
+        "TotalLicenses": 6,
+        "UsedLicenses": 3
+      }
+    ],
+    "asignacionesSCTecnico": 0,
+    "continuidad": {
+      "fecha": "2026-12-02T16:02:08.136Z",
+      "arnesRetirado": true,
+      "apiNormal": true,
+      "sondas": [
+        {
+          "via": "loopback",
+          "sinBearer": 401,
+          "conBearer": 404,
+          "codigo": "OPERACION_NO_ENCONTRADA"
+        },
+        {
+          "via": "HTTPS temporal con certificado validado",
+          "sinBearer": 401,
+          "conBearer": 404,
+          "codigo": "OPERACION_NO_ENCONTRADA"
+        }
+      ],
+      "copiaAisladaDetenida": true
+    }
+  },
+  "editorial": {
+    "archivosPublicables": 132,
+    "archivosTextoRevisados": 107,
+    "capturasRevisadas": 25,
+    "mencionesDeElaboracion": 0,
+    "secretosDetectados": 0,
+    "alcance": "Código propio, documentación, scripts, manifiesto, plantillas accesibles y capturas. Revisión contextual de imágenes; dependencias y licencias de terceros conservadas. Sin revisión del historial ni publicaciones externas."
+  }
+}

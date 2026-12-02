@@ -26,4 +26,15 @@ SC_Credencial concede únicamente acceso al principal de esta integración. Asig
 
 Las asignaciones de la cuenta técnica usadas para esta demo fueron temporales y deben quedar retiradas al cerrar. Las cuentas ficticias, solicitudes, intentos y recibos se conservan. Una credencial configurada no equivale a habilitación permanente de una identidad comercial.
 
-El túnel temporal no acredita aptitud productiva ni disponibilidad tras reiniciar Windows. La comprobación visual, las sesiones ordinarias y el aislamiento efectivo según la política de Account requieren sus propias evidencias.
+El túnel temporal no acredita aptitud productiva ni disponibilidad tras reiniciar Windows. Las sesiones ordinarias y el recorrido visual quedaron comprobados en entrega 4; Account interno ReadWrite delimita el alcance de la compartición.
+
+
+## Reinicio comprobado en entrega 4
+
+Antes de detener o cambiar la vía, comprobar que SC_Trabajo no tiene AsyncApexJob en Queued, Holding, Preparing o Processing; esperar a su terminación si los hay. La cuenta técnica no necesita recibir conjuntos SC para esta comprobación de trabajos. Contrastar el PID propio antes de detener API o túnel.
+
+Arrancar PostgreSQL con su .local/pgdata existente y su puerto, aplicar migración repetible y arrancar la API normal. Restablecer el túnel hacia 127.0.0.1:3008 y actualizar únicamente el endpoint de SC_Clientes mediante su configuración privada. Conservar SC_ClientesExterna, el principal Demo, su token y las opciones de cabecera.
+
+Se ejecutó ese reinicio. El primer intento del proveedor devolvió HTTP 429; un único reintento posterior, separado por otras comprobaciones, obtuvo una ruta nueva. Se verificaron certificado y HTTP 401 sin Bearer, 404 OPERACION_NO_ENCONTRADA con Bearer y después callouts reales de recuperación desde la sesión ordinaria de Operaciones. La API y la base siguen locales: solo el contrato autenticado atraviesa el túnel.
+
+Al terminar se retiró el arnés, se restauró la API normal y se comprobó de nuevo 401/404. La ruta temporal actual y la anterior permanecen solo en .local; no utilizar una URL de evidencia histórica para la siguiente sesión. El proceso temporal puede detenerse y perder disponibilidad; no equivale a alojamiento permanente.

@@ -33,7 +33,7 @@ const proxy = createServer(async (req,res) => {
             seen.add(uuid);
             if(fixture.behavior==='beforeArrival') {
                 const count=await pool.query('SELECT count(*)::int AS n FROM operaciones WHERE operacion_id=$1',[uuid]);
-                await audit({uuid,method:'PUT',action:'corte_antes_de_llegar',recibos:count.rows[0].n});
+                await audit({uuid,method:'PUT',action:'corte_antes_de_llegar',requestSha256:createHash('sha256').update(body).digest('hex'),recibos:count.rows[0].n});
                 res.destroy(); return;
             }
         } else { fixture=undefined; }
@@ -41,11 +41,11 @@ const proxy = createServer(async (req,res) => {
             headers:{Authorization:req.headers.authorization??'', 'Content-Type':req.headers['content-type']??'application/json'},
             body:req.method==='PUT'?body:undefined});
         const data=await response.text();
-        if(authenticated && uuid) await audit({uuid,method:req.method,status:response.status,action:'respuesta_origen'});
+        if(authenticated && uuid) await audit({uuid,method:req.method,status:response.status,action:'respuesta_origen',requestSha256:req.method==='PUT'?createHash('sha256').update(body).digest('hex'):undefined});
         if(fixture?.behavior==='afterCommit' && uuid) {
             const count=await pool.query('SELECT recibo FROM operaciones WHERE operacion_id=$1',[uuid]);
             if(count.rowCount!==1) throw new Error('No se confirmó persistencia antes del corte');
-            await audit({uuid,method:'PUT',action:'corte_despues_commit',recibo:count.rows[0].recibo});
+            await audit({uuid,method:'PUT',action:'corte_despues_commit',requestSha256:createHash('sha256').update(body).digest('hex'),recibo:count.rows[0].recibo});
             res.destroy(); return;
         }
         res.writeHead(response.status,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'});
