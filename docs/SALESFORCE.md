@@ -1,6 +1,6 @@
 # Instalación y comprobación Salesforce
 
-Estado: componentes preparados y conversión local realizada. No se ha ejecutado compilación, validación remota, despliegue, prueba Apex ni demo comercial. Una sesión de navegador abierta no equivale a autorización de despliegue ni a un destino CLI identificado para este proyecto.
+Estado del 02/12/2026: componentes compilados e instalados en la Developer Edition verificada 00Dg700000R6f8zEAB. Validación 0Afg700000MD89bCAD y despliegue 0Afg700000MDZo6CAH satisfactorios, 30 componentes y 15/15 pruebas Apex en ambos. La API permanece local; no hay credencial de callout configurada ni habilitación comercial o demo real. Véase [evidencia](evidencias/CONTINUACION-20261202.md).
 
 ## Componentes
 
@@ -26,9 +26,9 @@ sf.cmd project deploy start --target-org $Target --manifest manifest/package.xml
 sf.cmd apex run test --target-org $Target --tests SC_SolicitudesTest --code-coverage --result-format human --wait 20
 ~~~
 
-No se ha ejecutado ninguno de esos comandos contra una org. El manifiesto contiene solo los componentes de esta integración. No incluye Named/External Credential porque su URL y autenticación deben permanecer fuera de Git.
+La continuación del 02/12 ejecutó la consulta de Organization, project deploy start --dry-run y project deploy start con RunSpecifiedTests. Las pruebas se ejecutaron dentro de esas dos operaciones; no se ejecutó por separado apex run test ni project deploy validate. Los comandos anteriores se conservan como procedimiento para una instalación futura. No repetir el despliegue existente por continuidad. El manifiesto contiene solo los componentes de esta integración. No incluye Named/External Credential porque su URL y autenticación deben permanecer fuera de Git.
 
-Las 15 pruebas Apex preparadas usan HttpCalloutMock y usuarios con perfil Minimum Access - Salesforce. Cubren éxito, rechazo, timeout, JSON ilegible, UUID/versión/tipo/HTTP incoherentes, doble solicitud, captura anterior a una edición, A → B → A, mayúsculas, teléfono nulo, permiso directo, falta de acceso a objeto/campos e ID inválido. La ejecución en org determinará compilación, cobertura y resultados; los mocks no acreditan conectividad.
+Las 15 pruebas Apex ejecutadas en la org usan HttpCalloutMock y usuarios con perfil Minimum Access - Salesforce. Cubren éxito, rechazo, timeout, JSON ilegible, UUID/versión/tipo/HTTP incoherentes, doble solicitud, captura anterior a una edición, A → B → A, mayúsculas, teléfono nulo, permiso directo, falta de acceso a objeto/campos e ID inválido. Las 15 finalizaron correctamente: SC_Solicitudes 48/48 ubicaciones cubiertas y SC_Envio 55/56. Los mocks no acreditan conectividad ni sustituyen el recorrido comercial visual.
 
 ## Credencial privada
 

@@ -1,0 +1,182 @@
+{
+    "fecha":  "2026-12-02",
+    "orgId":  "00Dg700000R6f8zEAB",
+    "edition":  "Developer Edition",
+    "reports":  [
+                    {
+                        "id":  "0Afg700000MD89bCAD",
+                        "status":  "Succeeded",
+                        "checkOnly":  true,
+                        "success":  true,
+                        "components":  30,
+                        "tests":  15,
+                        "testErrors":  0,
+                        "completedDate":  "2026-12-02T13:58:23.000Z",
+                        "codeCoverage":  [
+                                             {
+                                                 "name":  "SC_Envio",
+                                                 "numLocations":  56,
+                                                 "numLocationsNotCovered":  1
+                                             },
+                                             {
+                                                 "name":  "SC_Solicitudes",
+                                                 "numLocations":  48,
+                                                 "numLocationsNotCovered":  0
+                                             }
+                                         ],
+                        "passed":  [
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "actionPermissionDoesNotReplaceObjectAndFieldAccess"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "capturedSnapshotSurvivesAccountEdit"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "directMethodDeniedWithoutPermission"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "duplicateDoesNotEnqueueTwice"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "invalidAccountIdDoesNotCreateRequest"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "invalidJson"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "phoneClearIsNewSnapshot"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "rejection"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "sequenceABAAndCaseChange"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "success"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "timeout"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "unexpectedSuccessStatus"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "wrongUuid"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "wrongVersion"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "wrongVersionType"
+                                       }
+                                   ]
+                    },
+                    {
+                        "id":  "0Afg700000MDZo6CAH",
+                        "status":  "Succeeded",
+                        "checkOnly":  false,
+                        "success":  true,
+                        "components":  30,
+                        "tests":  15,
+                        "testErrors":  0,
+                        "completedDate":  "2026-12-02T13:59:56.000Z",
+                        "codeCoverage":  [
+                                             {
+                                                 "name":  "SC_Solicitudes",
+                                                 "numLocations":  48,
+                                                 "numLocationsNotCovered":  0
+                                             },
+                                             {
+                                                 "name":  "SC_Envio",
+                                                 "numLocations":  56,
+                                                 "numLocationsNotCovered":  1
+                                             }
+                                         ],
+                        "passed":  [
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "actionPermissionDoesNotReplaceObjectAndFieldAccess"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "capturedSnapshotSurvivesAccountEdit"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "directMethodDeniedWithoutPermission"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "duplicateDoesNotEnqueueTwice"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "invalidAccountIdDoesNotCreateRequest"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "invalidJson"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "phoneClearIsNewSnapshot"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "rejection"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "sequenceABAAndCaseChange"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "success"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "timeout"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "unexpectedSuccessStatus"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "wrongUuid"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "wrongVersion"
+                                       },
+                                       {
+                                           "name":  "SC_SolicitudesTest",
+                                           "methodName":  "wrongVersionType"
+                                       }
+                                   ]
+                    }
+                ],
+    "businessRecords":  {
+                            "intentos":  0,
+                            "solicitudes":  0
+                        },
+    "api":  "local",
+    "httpsExterno":  "no habilitado",
+    "calloutReal":  "no ejecutado"
+}

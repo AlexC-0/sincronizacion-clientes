@@ -2,7 +2,7 @@
 
 API de demostración para enviar instantáneas de Account a PostgreSQL y recuperar el recibo de cada operación. Incluye componentes Salesforce preparados para solicitar y enviar esas instantáneas.
 
-Estado del 30/11/2026: **API local verificada, 12/12 pruebas con PostgreSQL real**. Demo local con una fila actualizada y dos recibos. Metadatos Salesforce convertidos localmente; compilación Apex, despliegue, pruebas en org y recorrido HTTPS pendientes. Véanse [estado](docs/STATUS.md), [contrato](docs/API.md), [instalación Salesforce](docs/SALESFORCE.md) y [evidencia](docs/evidencias/BACKEND.md).
+Estado del 02/12/2026: **API local verificada, 12/12 pruebas con PostgreSQL real**. Salesforce instalado: 30 componentes y 15/15 pruebas Apex correctas en validación y despliegue. La demo HTTP conserva una fila actualizada y dos recibos. La API permanece local; HTTPS externo, credenciales de callout, habilitación comercial y demo desde Account pendientes. Véanse [estado](docs/STATUS.md), [contrato](docs/API.md), [instalación Salesforce](docs/SALESFORCE.md) y [evidencia actual](docs/evidencias/CONTINUACION-20261202.md).
 
 ## Arranque en Windows
 
@@ -60,6 +60,6 @@ Las migraciones son transaccionales y repetibles. La migración inicial conserva
 
 Para exponer la API hace falta una ruta HTTPS autorizada con certificado válido y sin pantalla intermedia. El servicio exige Bearer incluso en GET. PostgreSQL permanece en loopback. No hay URL, túnel ni credencial externa configurados en este repositorio.
 
-Los componentes Salesforce usan la Named Credential SC_Clientes; URL y autenticación se configuran privadamente. La consulta y el envío comerciales, las pruebas Apex y la demo desde Account requieren la instalación y los permisos descritos en docs/SALESFORCE.md.
+Los componentes Salesforce usan la Named Credential SC_Clientes; URL y autenticación se configuran privadamente. Las pruebas Apex ya se ejecutaron en la org con HttpCalloutMock. La consulta y el envío comerciales y la demo desde Account requieren configurar la conectividad y los permisos descritos en docs/SALESFORCE.md.
 
 No hay reintentos automáticos ni consola de Operaciones. La entrega siguiente deberá consultar recibos y retransmitir exactamente la solicitud conservada.

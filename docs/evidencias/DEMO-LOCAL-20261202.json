@@ -1,0 +1,39 @@
+{
+  "recorrido": "HTTP local; no es una demo Salesforce",
+  "clientes": [
+    {
+      "org_id": "00D000000000001EAA",
+      "account_id": "001532058855857AAA",
+      "version": 2,
+      "telefono": null,
+      "operacion_id": "ebce3349-bce7-43f1-8604-0e1c405aa1d7"
+    }
+  ],
+  "operaciones": [
+    {
+      "operacion_id": "19977843-8b51-4831-a7f1-da3dd8497a39",
+      "recibo": {
+        "orgId": "00D000000000001EAA",
+        "codigo": "APLICADA",
+        "estado": "aplicada",
+        "version": 1,
+        "accountId": "001532058855857AAA",
+        "operacionId": "19977843-8b51-4831-a7f1-da3dd8497a39",
+        "registradoEn": "2026-12-02T13:58:14.211Z"
+      }
+    },
+    {
+      "operacion_id": "ebce3349-bce7-43f1-8604-0e1c405aa1d7",
+      "recibo": {
+        "orgId": "00D000000000001EAA",
+        "codigo": "APLICADA",
+        "estado": "aplicada",
+        "version": 2,
+        "accountId": "001532058855857AAA",
+        "operacionId": "ebce3349-bce7-43f1-8604-0e1c405aa1d7",
+        "registradoEn": "2026-12-02T13:58:14.271Z"
+      }
+    }
+  ],
+  "repeticion": "recibo original conservado"
+}
