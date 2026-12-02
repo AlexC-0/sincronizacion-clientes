@@ -2,7 +2,7 @@
 
 API de demostración para enviar instantáneas de Account a PostgreSQL y recuperar el recibo de cada operación. Incluye componentes Salesforce preparados para solicitar y enviar esas instantáneas.
 
-Estado del 02/12/2026: **API local verificada, 12/12 pruebas con PostgreSQL real**. Salesforce instalado: 30 componentes y 15/15 pruebas Apex correctas en validación y despliegue. La demo HTTP conserva una fila actualizada y dos recibos. La API permanece local; HTTPS externo, credenciales de callout, habilitación comercial y demo desde Account pendientes. Véanse [estado](docs/STATUS.md), [contrato](docs/API.md), [instalación Salesforce](docs/SALESFORCE.md) y [evidencia actual](docs/evidencias/CONTINUACION-20261202.md).
+Entrega 3 del 02/12/2026: **consola de Operaciones y recuperación instaladas, 38/38 pruebas Apex y 12/12 pruebas PostgreSQL correctas**. Sonda HTTPS y ambos casos de recuperación comprobados con callouts reales; la demo normal actualiza una sola fila. Pendientes el recorrido visual y la sesión comercial ordinaria. Véanse [estado](docs/STATUS.md), [operación](docs/OPERACIONES.md), [contrato](docs/API.md), [instalación](docs/SALESFORCE.md) y [evidencia de entrega 3](docs/evidencias/ENTREGA-3.md).
 
 ## Arranque en Windows
 
@@ -56,10 +56,10 @@ Las pruebas hacen peticiones HTTP y consultas SQL. Un contador SQL exclusivo de 
 
 Las migraciones son transaccionales y repetibles. La migración inicial conserva tablas existentes. La base de demo no se trunca durante las pruebas.
 
-## Recorridos pendientes
+## Salesforce y HTTPS de demostración
 
-Para exponer la API hace falta una ruta HTTPS autorizada con certificado válido y sin pantalla intermedia. El servicio exige Bearer incluso en GET. PostgreSQL permanece en loopback. No hay URL, túnel ni credencial externa configurados en este repositorio.
+La aplicación Sincronización de clientes incluye la acción comercial en su ficha Account y la pantalla de Operaciones. [OPERACIONES.md](docs/OPERACIONES.md) explica permisos, consulta de recibos, recuperación y máximo de tres cupos de envío.
 
-Los componentes Salesforce usan la Named Credential SC_Clientes; URL y autenticación se configuran privadamente. Las pruebas Apex ya se ejecutaron en la org con HttpCalloutMock. La consulta y el envío comerciales y la demo desde Account requieren configurar la conectividad y los permisos descritos en docs/SALESFORCE.md.
+La API tiene una ruta HTTPS temporal de Cloudflare comprobada desde Salesforce mediante Named/External Credential. URL y token permanecen fuera del repositorio. El túnel depende de su proceso y del equipo encendido; véase [HTTPS-DEMO.md](docs/HTTPS-DEMO.md). PostgreSQL sigue en loopback.
 
-No hay reintentos automáticos ni consola de Operaciones. La entrega siguiente deberá consultar recibos y retransmitir exactamente la solicitud conservada.
+La demo real de esta entrega fue iniciada por métodos Apex en la cuenta técnica. Sus permisos temporales se retiraron. La comprobación visual y las sesiones ordinarias continúan pendientes; no equivalen a los callouts y pruebas ya realizados.

@@ -1,6 +1,7 @@
 <template>
     <lightning-quick-action-panel header="Enviar al sistema externo">
         <p>Se enviarán el nombre y el teléfono actuales de esta cuenta.</p>
+        <template lwc:if={unauthorized}><p>No dispone del permiso comercial para solicitar envíos.</p></template>
         <template lwc:if={error}><p class="slds-text-color_error slds-m-top_small" role="alert">{error}</p></template>
         <template lwc:if={result}>
             <div class="slds-m-top_medium" aria-live="polite">

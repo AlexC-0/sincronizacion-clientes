@@ -1,0 +1,185 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+  <applicationVisibilities>
+    <application xmlns="http://soap.sforce.com/2006/04/metadata">SC_Clientes</application>
+    <visible xmlns="http://soap.sforce.com/2006/04/metadata">true</visible>
+  </applicationVisibilities>
+  <classAccesses>
+    <apexClass xmlns="http://soap.sforce.com/2006/04/metadata">SC_Operaciones</apexClass>
+    <enabled xmlns="http://soap.sforce.com/2006/04/metadata">true</enabled>
+  </classAccesses>
+  <customPermissions>
+    <enabled xmlns="http://soap.sforce.com/2006/04/metadata">true</enabled>
+    <name xmlns="http://soap.sforce.com/2006/04/metadata">SC_ConsultarRecibos</name>
+  </customPermissions>
+  <customPermissions>
+    <enabled xmlns="http://soap.sforce.com/2006/04/metadata">true</enabled>
+    <name xmlns="http://soap.sforce.com/2006/04/metadata">SC_RecuperarEnvios</name>
+  </customPermissions>
+  <description>Consulta de recibos y recuperación controlada. Sin permiso comercial ni edición del seguimiento.</description>
+  <fieldPermissions>
+    <editable>false</editable>
+    <field>SC_Solicitud__c.OperacionId__c</field>
+    <readable>true</readable>
+  </fieldPermissions>
+  <fieldPermissions>
+    <editable>false</editable>
+    <field>Account.Phone</field>
+    <readable>true</readable>
+  </fieldPermissions>
+  <fieldPermissions>
+    <editable>false</editable>
+    <field>SC_Solicitud__c.Version__c</field>
+    <readable>true</readable>
+  </fieldPermissions>
+  <fieldPermissions>
+    <editable>false</editable>
+    <field>SC_Solicitud__c.TrabajoId__c</field>
+    <readable>true</readable>
+  </fieldPermissions>
+  <fieldPermissions>
+    <editable>false</editable>
+    <field>SC_Solicitud__c.Recibo__c</field>
+    <readable>true</readable>
+  </fieldPermissions>
+  <fieldPermissions>
+    <editable>false</editable>
+    <field>SC_Solicitud__c.Nombre__c</field>
+    <readable>true</readable>
+  </fieldPermissions>
+  <fieldPermissions>
+    <editable>false</editable>
+    <field>SC_Solicitud__c.Diagnostico__c</field>
+    <readable>true</readable>
+  </fieldPermissions>
+  <fieldPermissions>
+    <editable>false</editable>
+    <field>SC_Solicitud__c.Codigo__c</field>
+    <readable>true</readable>
+  </fieldPermissions>
+  <fieldPermissions>
+    <editable>false</editable>
+    <field>SC_Intento__c.Diagnostico__c</field>
+    <readable>true</readable>
+  </fieldPermissions>
+  <fieldPermissions>
+    <editable>false</editable>
+    <field>SC_Solicitud__c.OrgId__c</field>
+    <readable>true</readable>
+  </fieldPermissions>
+  <fieldPermissions>
+    <editable>false</editable>
+    <field>SC_Solicitud__c.Estado__c</field>
+    <readable>true</readable>
+  </fieldPermissions>
+  <fieldPermissions>
+    <editable>false</editable>
+    <field>SC_Intento__c.Codigo__c</field>
+    <readable>true</readable>
+  </fieldPermissions>
+  <fieldPermissions>
+    <editable>false</editable>
+    <field>SC_Intento__c.Fecha__c</field>
+    <readable>true</readable>
+  </fieldPermissions>
+  <fieldPermissions>
+    <editable>false</editable>
+    <field>SC_Intento__c.Estado__c</field>
+    <readable>true</readable>
+  </fieldPermissions>
+  <fieldPermissions>
+    <editable xmlns="http://soap.sforce.com/2006/04/metadata">false</editable>
+    <field xmlns="http://soap.sforce.com/2006/04/metadata">SC_Solicitud__c.Envios__c</field>
+    <readable xmlns="http://soap.sforce.com/2006/04/metadata">true</readable>
+  </fieldPermissions>
+  <fieldPermissions>
+    <editable xmlns="http://soap.sforce.com/2006/04/metadata">false</editable>
+    <field xmlns="http://soap.sforce.com/2006/04/metadata">SC_Solicitud__c.Activo__c</field>
+    <readable xmlns="http://soap.sforce.com/2006/04/metadata">true</readable>
+  </fieldPermissions>
+  <fieldPermissions>
+    <editable xmlns="http://soap.sforce.com/2006/04/metadata">false</editable>
+    <field xmlns="http://soap.sforce.com/2006/04/metadata">SC_Solicitud__c.Cupos__c</field>
+    <readable xmlns="http://soap.sforce.com/2006/04/metadata">true</readable>
+  </fieldPermissions>
+  <fieldPermissions>
+    <editable>false</editable>
+    <field>SC_Intento__c.HttpStatus__c</field>
+    <readable>true</readable>
+  </fieldPermissions>
+  <fieldPermissions>
+    <editable xmlns="http://soap.sforce.com/2006/04/metadata">false</editable>
+    <field xmlns="http://soap.sforce.com/2006/04/metadata">SC_Intento__c.Generacion__c</field>
+    <readable xmlns="http://soap.sforce.com/2006/04/metadata">true</readable>
+  </fieldPermissions>
+  <fieldPermissions>
+    <editable xmlns="http://soap.sforce.com/2006/04/metadata">false</editable>
+    <field xmlns="http://soap.sforce.com/2006/04/metadata">SC_Solicitud__c.TipoTrabajo__c</field>
+    <readable xmlns="http://soap.sforce.com/2006/04/metadata">true</readable>
+  </fieldPermissions>
+  <fieldPermissions>
+    <editable>false</editable>
+    <field>SC_Solicitud__c.Instantanea__c</field>
+    <readable>true</readable>
+  </fieldPermissions>
+  <fieldPermissions>
+    <editable>false</editable>
+    <field>SC_Solicitud__c.Telefono__c</field>
+    <readable>true</readable>
+  </fieldPermissions>
+  <fieldPermissions>
+    <editable xmlns="http://soap.sforce.com/2006/04/metadata">false</editable>
+    <field xmlns="http://soap.sforce.com/2006/04/metadata">SC_Intento__c.Tipo__c</field>
+    <readable xmlns="http://soap.sforce.com/2006/04/metadata">true</readable>
+  </fieldPermissions>
+  <fieldPermissions>
+    <editable xmlns="http://soap.sforce.com/2006/04/metadata">false</editable>
+    <field xmlns="http://soap.sforce.com/2006/04/metadata">SC_Intento__c.Enviado__c</field>
+    <readable xmlns="http://soap.sforce.com/2006/04/metadata">true</readable>
+  </fieldPermissions>
+  <fieldPermissions>
+    <editable xmlns="http://soap.sforce.com/2006/04/metadata">false</editable>
+    <field xmlns="http://soap.sforce.com/2006/04/metadata">SC_Solicitud__c.Generacion__c</field>
+    <readable xmlns="http://soap.sforce.com/2006/04/metadata">true</readable>
+  </fieldPermissions>
+  <label>Sincronización de clientes: Operaciones</label>
+  <objectPermissions>
+    <allowCreate>false</allowCreate>
+    <allowDelete>false</allowDelete>
+    <allowEdit>false</allowEdit>
+    <allowRead>true</allowRead>
+    <modifyAllRecords>false</modifyAllRecords>
+    <object>Account</object>
+    <viewAllRecords>false</viewAllRecords>
+  </objectPermissions>
+  <objectPermissions>
+    <allowCreate>false</allowCreate>
+    <allowDelete>false</allowDelete>
+    <allowEdit>false</allowEdit>
+    <allowRead>true</allowRead>
+    <modifyAllRecords>false</modifyAllRecords>
+    <object>SC_Intento__c</object>
+    <viewAllRecords>false</viewAllRecords>
+  </objectPermissions>
+  <objectPermissions>
+    <allowCreate>false</allowCreate>
+    <allowDelete>false</allowDelete>
+    <allowEdit>false</allowEdit>
+    <allowRead>true</allowRead>
+    <modifyAllRecords>false</modifyAllRecords>
+    <object>SC_Solicitud__c</object>
+    <viewAllRecords>false</viewAllRecords>
+  </objectPermissions>
+  <tabSettings>
+    <tab xmlns="http://soap.sforce.com/2006/04/metadata">standard-Account</tab>
+    <visibility xmlns="http://soap.sforce.com/2006/04/metadata">Visible</visibility>
+  </tabSettings>
+  <tabSettings>
+    <tab xmlns="http://soap.sforce.com/2006/04/metadata">SC_Operaciones</tab>
+    <visibility xmlns="http://soap.sforce.com/2006/04/metadata">Visible</visibility>
+  </tabSettings>
+  <tabSettings>
+    <tab>SC_Solicitud__c</tab>
+    <visibility>Visible</visibility>
+  </tabSettings>
+</PermissionSet>

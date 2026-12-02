@@ -1,0 +1,550 @@
+{
+    "fecha":  "2026-12-02",
+    "orgId":  "00Dg700000R6f8zEAB",
+    "recorrido":  "Salesforce por Anonymous Apex y Queueable -\u003e Named Credential -\u003e HTTPS Cloudflare -\u003e arnes privado -\u003e API -\u003e PostgreSQL",
+    "limitaciones":  [
+                         "No se comprobo el recorrido visual LWC ni una sesion comercial ordinaria",
+                         "Exclusion probada en logica transaccional; sin reproduccion de dos clics reales simultaneos",
+                         "Account interno ReadWrite; no se modifico OWD para crear una denegacion entre propietarios"
+                     ],
+    "accounts":  {
+                     "sinLlegada":  "001g700001PnaDAAAZ",
+                     "perdida":  "001g700001PnaD9AAJ",
+                     "normal":  "001g700001PnaD8AAJ"
+                 },
+    "clients":  [
+                    {
+                        "org_id":  "00Dg700000R6f8zEAB",
+                        "account_id":  "001g700001PnaD8AAJ",
+                        "version":  2,
+                        "telefono":  null,
+                        "operacion_id":  "58ce448c-18ad-4a95-b0d9-ef27c6e1f3a9",
+                        "actualizado_en":  "2026-12-02T14:41:43.432Z",
+                        "xmin":  "981",
+                        "ctid":  "(0,7)"
+                    },
+                    {
+                        "org_id":  "00Dg700000R6f8zEAB",
+                        "account_id":  "001g700001PnaD9AAJ",
+                        "version":  1,
+                        "telefono":  "+34 900 000 102",
+                        "operacion_id":  "11a32d71-2c6e-4933-b628-4e4e0534c63a",
+                        "actualizado_en":  "2026-12-02T14:40:18.163Z",
+                        "xmin":  "980",
+                        "ctid":  "(0,6)"
+                    },
+                    {
+                        "org_id":  "00Dg700000R6f8zEAB",
+                        "account_id":  "001g700001PnaDAAAZ",
+                        "version":  1,
+                        "telefono":  "+34 900 000 103",
+                        "operacion_id":  "aea4fdad-3ea6-4971-94a5-02869d459cb3",
+                        "actualizado_en":  "2026-12-02T14:43:48.851Z",
+                        "xmin":  "982",
+                        "ctid":  "(0,8)"
+                    }
+                ],
+    "operations":  [
+                       {
+                           "id":  "a08g700004Kc9ntAAB",
+                           "referencia":  "SC-000000",
+                           "accountId":  "001g700001PnaD8AAJ",
+                           "uuid":  "a38ee8de-74a7-4386-b370-68d86c00203f",
+                           "version":  1,
+                           "estado":  "Exito",
+                           "envios":  1,
+                           "cupos":  1,
+                           "snapshotSha256":  "2751a6667c7c9a3e61f552f9bd6eb3b243c952cbf43e81164dbc4e7a051e72b6"
+                       },
+                       {
+                           "id":  "a08g700004Kc9nuAAB",
+                           "referencia":  "SC-000001",
+                           "accountId":  "001g700001PnaD9AAJ",
+                           "uuid":  "11a32d71-2c6e-4933-b628-4e4e0534c63a",
+                           "version":  1,
+                           "estado":  "Exito",
+                           "envios":  1,
+                           "cupos":  1,
+                           "snapshotSha256":  "a3980eff94323d119ad6ab47355a81c8e4f1c6f4890af67edfb6dfee3521cc57"
+                       },
+                       {
+                           "id":  "a08g700004Kc9nvAAB",
+                           "referencia":  "SC-000002",
+                           "accountId":  "001g700001PnaDAAAZ",
+                           "uuid":  "aea4fdad-3ea6-4971-94a5-02869d459cb3",
+                           "version":  1,
+                           "estado":  "Exito",
+                           "envios":  2,
+                           "cupos":  2,
+                           "snapshotSha256":  "10335ebe3906d3ba1c7990ef7cb2029a94a7d100df63a822ae8389a10f4f24a8"
+                       },
+                       {
+                           "id":  "a08g700004Kb7j6AAB",
+                           "referencia":  "SC-000003",
+                           "accountId":  "001g700001PnaD8AAJ",
+                           "uuid":  "58ce448c-18ad-4a95-b0d9-ef27c6e1f3a9",
+                           "version":  2,
+                           "estado":  "Exito",
+                           "envios":  1,
+                           "cupos":  1,
+                           "snapshotSha256":  "8ba909ff4a6c51a08a1e3aa9f37624e25bed506cc4034cf633c2787274e881b2"
+                       }
+                   ],
+    "receipts":  [
+                     {
+                         "uuid":  "a38ee8de-74a7-4386-b370-68d86c00203f",
+                         "http":  200,
+                         "receipt":  {
+                                         "orgId":  "00Dg700000R6f8zEAB",
+                                         "codigo":  "APLICADA",
+                                         "estado":  "aplicada",
+                                         "version":  1,
+                                         "accountId":  "001g700001PnaD8AAJ",
+                                         "operacionId":  "a38ee8de-74a7-4386-b370-68d86c00203f",
+                                         "registradoEn":  "2026-12-02T14:40:06.836Z"
+                                     }
+                     },
+                     {
+                         "uuid":  "11a32d71-2c6e-4933-b628-4e4e0534c63a",
+                         "http":  200,
+                         "receipt":  {
+                                         "orgId":  "00Dg700000R6f8zEAB",
+                                         "codigo":  "APLICADA",
+                                         "estado":  "aplicada",
+                                         "version":  1,
+                                         "accountId":  "001g700001PnaD9AAJ",
+                                         "operacionId":  "11a32d71-2c6e-4933-b628-4e4e0534c63a",
+                                         "registradoEn":  "2026-12-02T14:40:18.158Z"
+                                     }
+                     },
+                     {
+                         "uuid":  "58ce448c-18ad-4a95-b0d9-ef27c6e1f3a9",
+                         "http":  200,
+                         "receipt":  {
+                                         "orgId":  "00Dg700000R6f8zEAB",
+                                         "codigo":  "APLICADA",
+                                         "estado":  "aplicada",
+                                         "version":  2,
+                                         "accountId":  "001g700001PnaD8AAJ",
+                                         "operacionId":  "58ce448c-18ad-4a95-b0d9-ef27c6e1f3a9",
+                                         "registradoEn":  "2026-12-02T14:41:43.395Z"
+                                     }
+                     },
+                     {
+                         "uuid":  "aea4fdad-3ea6-4971-94a5-02869d459cb3",
+                         "http":  200,
+                         "receipt":  {
+                                         "orgId":  "00Dg700000R6f8zEAB",
+                                         "codigo":  "APLICADA",
+                                         "estado":  "aplicada",
+                                         "version":  1,
+                                         "accountId":  "001g700001PnaDAAAZ",
+                                         "operacionId":  "aea4fdad-3ea6-4971-94a5-02869d459cb3",
+                                         "registradoEn":  "2026-12-02T14:43:48.847Z"
+                                     }
+                     }
+                 ],
+    "history":  [
+                    {
+                        "Solicitud__c":  "a08g700004Kc9ntAAB",
+                        "Fecha__c":  "2026-12-02T14:39:58.000+0000",
+                        "Tipo__c":  "Envio",
+                        "Estado__c":  "Exito",
+                        "Codigo__c":  "APLICADA",
+                        "HttpStatus__c":  200,
+                        "Enviado__c":  true
+                    },
+                    {
+                        "Solicitud__c":  "a08g700004Kc9nuAAB",
+                        "Fecha__c":  "2026-12-02T14:40:04.000+0000",
+                        "Tipo__c":  "Envio",
+                        "Estado__c":  "Desconocido",
+                        "Codigo__c":  "RESPUESTA_INCOHERENTE",
+                        "HttpStatus__c":  502,
+                        "Enviado__c":  true
+                    },
+                    {
+                        "Solicitud__c":  "a08g700004Kc9nvAAB",
+                        "Fecha__c":  "2026-12-02T14:40:05.000+0000",
+                        "Tipo__c":  "Envio",
+                        "Estado__c":  "Desconocido",
+                        "Codigo__c":  "RESPUESTA_INCOHERENTE",
+                        "HttpStatus__c":  502,
+                        "Enviado__c":  true
+                    },
+                    {
+                        "Solicitud__c":  "a08g700004Kc9nuAAB",
+                        "Fecha__c":  "2026-12-02T14:41:26.000+0000",
+                        "Tipo__c":  "Consulta",
+                        "Estado__c":  "Exito",
+                        "Codigo__c":  "APLICADA",
+                        "HttpStatus__c":  200,
+                        "Enviado__c":  false
+                    },
+                    {
+                        "Solicitud__c":  "a08g700004Kc9nvAAB",
+                        "Fecha__c":  "2026-12-02T14:41:26.000+0000",
+                        "Tipo__c":  "Consulta",
+                        "Estado__c":  "Desconocido",
+                        "Codigo__c":  "OPERACION_NO_ENCONTRADA",
+                        "HttpStatus__c":  404,
+                        "Enviado__c":  false
+                    },
+                    {
+                        "Solicitud__c":  "a08g700004Kb7j6AAB",
+                        "Fecha__c":  "2026-12-02T14:41:27.000+0000",
+                        "Tipo__c":  "Envio",
+                        "Estado__c":  "Exito",
+                        "Codigo__c":  "APLICADA",
+                        "HttpStatus__c":  200,
+                        "Enviado__c":  true
+                    },
+                    {
+                        "Solicitud__c":  "a08g700004Kc9nvAAB",
+                        "Fecha__c":  "2026-12-02T14:43:31.000+0000",
+                        "Tipo__c":  "Consulta",
+                        "Estado__c":  "Desconocido",
+                        "Codigo__c":  "OPERACION_NO_ENCONTRADA",
+                        "HttpStatus__c":  404,
+                        "Enviado__c":  false
+                    },
+                    {
+                        "Solicitud__c":  "a08g700004Kc9nvAAB",
+                        "Fecha__c":  "2026-12-02T14:43:48.000+0000",
+                        "Tipo__c":  "Envio",
+                        "Estado__c":  "Exito",
+                        "Codigo__c":  "APLICADA",
+                        "HttpStatus__c":  200,
+                        "Enviado__c":  true
+                    },
+                    {
+                        "Solicitud__c":  "a08g700004Kc9ntAAB",
+                        "Fecha__c":  "2026-12-02T14:44:59.000+0000",
+                        "Tipo__c":  "Consulta",
+                        "Estado__c":  "Exito",
+                        "Codigo__c":  "APLICADA",
+                        "HttpStatus__c":  200,
+                        "Enviado__c":  false
+                    }
+                ],
+    "audit":  [
+                  {
+                      "fecha":  "2026-12-02T14:40:06.853Z",
+                      "uuid":  "a38ee8de-74a7-4386-b370-68d86c00203f",
+                      "method":  "PUT",
+                      "status":  200,
+                      "action":  "respuesta_origen"
+                  },
+                  {
+                      "fecha":  "2026-12-02T14:40:06.944Z",
+                      "uuid":  "aea4fdad-3ea6-4971-94a5-02869d459cb3",
+                      "method":  "PUT",
+                      "action":  "corte_antes_de_llegar",
+                      "recibos":  0
+                  },
+                  {
+                      "fecha":  "2026-12-02T14:40:18.170Z",
+                      "uuid":  "11a32d71-2c6e-4933-b628-4e4e0534c63a",
+                      "method":  "PUT",
+                      "status":  200,
+                      "action":  "respuesta_origen"
+                  },
+                  {
+                      "fecha":  "2026-12-02T14:40:18.172Z",
+                      "uuid":  "11a32d71-2c6e-4933-b628-4e4e0534c63a",
+                      "method":  "PUT",
+                      "action":  "corte_despues_commit",
+                      "recibo":  {
+                                     "orgId":  "00Dg700000R6f8zEAB",
+                                     "codigo":  "APLICADA",
+                                     "estado":  "aplicada",
+                                     "version":  1,
+                                     "accountId":  "001g700001PnaD9AAJ",
+                                     "operacionId":  "11a32d71-2c6e-4933-b628-4e4e0534c63a",
+                                     "registradoEn":  "2026-12-02T14:40:18.158Z"
+                                 }
+                  },
+                  {
+                      "fecha":  "2026-12-02T14:41:30.818Z",
+                      "uuid":  "aea4fdad-3ea6-4971-94a5-02869d459cb3",
+                      "method":  "GET",
+                      "status":  404,
+                      "action":  "respuesta_origen"
+                  },
+                  {
+                      "fecha":  "2026-12-02T14:41:42.657Z",
+                      "uuid":  "11a32d71-2c6e-4933-b628-4e4e0534c63a",
+                      "method":  "GET",
+                      "status":  200,
+                      "action":  "respuesta_origen"
+                  },
+                  {
+                      "fecha":  "2026-12-02T14:41:43.450Z",
+                      "uuid":  "58ce448c-18ad-4a95-b0d9-ef27c6e1f3a9",
+                      "method":  "PUT",
+                      "status":  200,
+                      "action":  "respuesta_origen"
+                  },
+                  {
+                      "fecha":  "2026-12-02T14:43:48.531Z",
+                      "uuid":  "aea4fdad-3ea6-4971-94a5-02869d459cb3",
+                      "method":  "GET",
+                      "status":  404,
+                      "action":  "respuesta_origen"
+                  },
+                  {
+                      "fecha":  "2026-12-02T14:43:48.854Z",
+                      "uuid":  "aea4fdad-3ea6-4971-94a5-02869d459cb3",
+                      "method":  "PUT",
+                      "status":  200,
+                      "action":  "respuesta_origen"
+                  },
+                  {
+                      "fecha":  "2026-12-02T14:45:03.309Z",
+                      "uuid":  "a38ee8de-74a7-4386-b370-68d86c00203f",
+                      "method":  "GET",
+                      "status":  200,
+                      "action":  "respuesta_origen"
+                  }
+              ],
+    "reports":  [
+                    {
+                        "id":  "0Afg700000ME3uDCAT",
+                        "status":  "Succeeded",
+                        "checkOnly":  true,
+                        "components":  51,
+                        "tests":  38,
+                        "testErrors":  0,
+                        "coverage":  [
+                                         {
+                                             "name":  "SC_Solicitudes",
+                                             "locations":  47,
+                                             "notCovered":  0
+                                         },
+                                         {
+                                             "name":  "SC_Control",
+                                             "locations":  50,
+                                             "notCovered":  0
+                                         },
+                                         {
+                                             "name":  "SC_Operaciones",
+                                             "locations":  50,
+                                             "notCovered":  0
+                                         },
+                                         {
+                                             "name":  "SC_Acceso",
+                                             "locations":  18,
+                                             "notCovered":  0
+                                         },
+                                         {
+                                             "name":  "SC_Recibos",
+                                             "locations":  47,
+                                             "notCovered":  1
+                                         },
+                                         {
+                                             "name":  "SC_Envio",
+                                             "locations":  7,
+                                             "notCovered":  0
+                                         },
+                                         {
+                                             "name":  "SC_Trabajo",
+                                             "locations":  49,
+                                             "notCovered":  0
+                                         }
+                                     ],
+                        "passed":  [
+                                       "SC_OperacionesTest.badGetNeverPuts",
+                                       "SC_OperacionesTest.completedJobCanBeConciliated",
+                                       "SC_OperacionesTest.completedResultIsNeverDowngraded",
+                                       "SC_OperacionesTest.doubleRecoverySingleReservation",
+                                       "SC_OperacionesTest.getAppliedNoSecondPut",
+                                       "SC_OperacionesTest.getRejectedWithHttp200",
+                                       "SC_OperacionesTest.historicalReceiptAfterNewVersion",
+                                       "SC_OperacionesTest.html404NeverPuts",
+                                       "SC_OperacionesTest.inaccessibleAccountAndDirectDetailDenied",
+                                       "SC_OperacionesTest.legacyAttemptsPreserved",
+                                       "SC_OperacionesTest.legacyQueueableDoesNotResend",
+                                       "SC_OperacionesTest.missingThenExactPut",
+                                       "SC_OperacionesTest.paginationFiltersAndValidation",
+                                       "SC_OperacionesTest.permissionWithdrawalStopsCallout",
+                                       "SC_OperacionesTest.permissionsDirectInvocation",
+                                       "SC_OperacionesTest.queryAllowedAfterThree",
+                                       "SC_OperacionesTest.recoverFindsReceiptNoPut",
+                                       "SC_OperacionesTest.rejectAndLimitDeny",
+                                       "SC_OperacionesTest.staleJobAndLateGeneration",
+                                       "SC_OperacionesTest.thirdSendIsLast",
+                                       "SC_OperacionesTest.timeoutNeverPuts",
+                                       "SC_OperacionesTest.unauthorizedNeverPuts",
+                                       "SC_OperacionesTest.wrongCaseNeverPuts",
+                                       "SC_SolicitudesTest.actionPermissionDoesNotReplaceObjectAndFieldAccess",
+                                       "SC_SolicitudesTest.capturedSnapshotSurvivesAccountEdit",
+                                       "SC_SolicitudesTest.directMethodDeniedWithoutPermission",
+                                       "SC_SolicitudesTest.duplicateDoesNotEnqueueTwice",
+                                       "SC_SolicitudesTest.invalidAccountIdDoesNotCreateRequest",
+                                       "SC_SolicitudesTest.invalidJson",
+                                       "SC_SolicitudesTest.phoneClearIsNewSnapshot",
+                                       "SC_SolicitudesTest.rejection",
+                                       "SC_SolicitudesTest.sequenceABAAndCaseChange",
+                                       "SC_SolicitudesTest.success",
+                                       "SC_SolicitudesTest.timeout",
+                                       "SC_SolicitudesTest.unexpectedSuccessStatus",
+                                       "SC_SolicitudesTest.wrongUuid",
+                                       "SC_SolicitudesTest.wrongVersion",
+                                       "SC_SolicitudesTest.wrongVersionType"
+                                   ]
+                    },
+                    {
+                        "id":  "0Afg700000MDX1XCAX",
+                        "status":  "Succeeded",
+                        "checkOnly":  false,
+                        "components":  51,
+                        "tests":  38,
+                        "testErrors":  0,
+                        "coverage":  [
+                                         {
+                                             "name":  "SC_Operaciones",
+                                             "locations":  50,
+                                             "notCovered":  0
+                                         },
+                                         {
+                                             "name":  "SC_Trabajo",
+                                             "locations":  49,
+                                             "notCovered":  0
+                                         },
+                                         {
+                                             "name":  "SC_Solicitudes",
+                                             "locations":  47,
+                                             "notCovered":  0
+                                         },
+                                         {
+                                             "name":  "SC_Recibos",
+                                             "locations":  47,
+                                             "notCovered":  1
+                                         },
+                                         {
+                                             "name":  "SC_Acceso",
+                                             "locations":  18,
+                                             "notCovered":  0
+                                         },
+                                         {
+                                             "name":  "SC_Control",
+                                             "locations":  50,
+                                             "notCovered":  0
+                                         },
+                                         {
+                                             "name":  "SC_Envio",
+                                             "locations":  7,
+                                             "notCovered":  0
+                                         }
+                                     ],
+                        "passed":  [
+                                       "SC_OperacionesTest.badGetNeverPuts",
+                                       "SC_OperacionesTest.completedJobCanBeConciliated",
+                                       "SC_OperacionesTest.completedResultIsNeverDowngraded",
+                                       "SC_OperacionesTest.doubleRecoverySingleReservation",
+                                       "SC_OperacionesTest.getAppliedNoSecondPut",
+                                       "SC_OperacionesTest.getRejectedWithHttp200",
+                                       "SC_OperacionesTest.historicalReceiptAfterNewVersion",
+                                       "SC_OperacionesTest.html404NeverPuts",
+                                       "SC_OperacionesTest.inaccessibleAccountAndDirectDetailDenied",
+                                       "SC_OperacionesTest.legacyAttemptsPreserved",
+                                       "SC_OperacionesTest.legacyQueueableDoesNotResend",
+                                       "SC_OperacionesTest.missingThenExactPut",
+                                       "SC_OperacionesTest.paginationFiltersAndValidation",
+                                       "SC_OperacionesTest.permissionWithdrawalStopsCallout",
+                                       "SC_OperacionesTest.permissionsDirectInvocation",
+                                       "SC_OperacionesTest.queryAllowedAfterThree",
+                                       "SC_OperacionesTest.recoverFindsReceiptNoPut",
+                                       "SC_OperacionesTest.rejectAndLimitDeny",
+                                       "SC_OperacionesTest.staleJobAndLateGeneration",
+                                       "SC_OperacionesTest.thirdSendIsLast",
+                                       "SC_OperacionesTest.timeoutNeverPuts",
+                                       "SC_OperacionesTest.unauthorizedNeverPuts",
+                                       "SC_OperacionesTest.wrongCaseNeverPuts",
+                                       "SC_SolicitudesTest.actionPermissionDoesNotReplaceObjectAndFieldAccess",
+                                       "SC_SolicitudesTest.capturedSnapshotSurvivesAccountEdit",
+                                       "SC_SolicitudesTest.directMethodDeniedWithoutPermission",
+                                       "SC_SolicitudesTest.duplicateDoesNotEnqueueTwice",
+                                       "SC_SolicitudesTest.invalidAccountIdDoesNotCreateRequest",
+                                       "SC_SolicitudesTest.invalidJson",
+                                       "SC_SolicitudesTest.phoneClearIsNewSnapshot",
+                                       "SC_SolicitudesTest.rejection",
+                                       "SC_SolicitudesTest.sequenceABAAndCaseChange",
+                                       "SC_SolicitudesTest.success",
+                                       "SC_SolicitudesTest.timeout",
+                                       "SC_SolicitudesTest.unexpectedSuccessStatus",
+                                       "SC_SolicitudesTest.wrongUuid",
+                                       "SC_SolicitudesTest.wrongVersion",
+                                       "SC_SolicitudesTest.wrongVersionType"
+                                   ]
+                    },
+                    {
+                        "id":  "0Afg700000ME79pCAD",
+                        "status":  "Succeeded",
+                        "checkOnly":  true,
+                        "components":  3,
+                        "tests":  0,
+                        "testErrors":  0,
+                        "coverage":  [
+
+                                     ],
+                        "passed":  [
+
+                                   ]
+                    },
+                    {
+                        "id":  "0Afg700000MDle0CAD",
+                        "status":  "Succeeded",
+                        "checkOnly":  false,
+                        "components":  3,
+                        "tests":  0,
+                        "testErrors":  0,
+                        "coverage":  [
+
+                                     ],
+                        "passed":  [
+
+                                   ]
+                    },
+                    {
+                        "id":  "0Afg700000ME8x7CAD",
+                        "status":  "Succeeded",
+                        "checkOnly":  false,
+                        "components":  1,
+                        "tests":  0,
+                        "testErrors":  0,
+                        "coverage":  [
+
+                                     ],
+                        "passed":  [
+
+                                   ]
+                    },
+                    {
+                        "id":  "0Afg700000MEBYRCA5",
+                        "status":  "Succeeded",
+                        "checkOnly":  false,
+                        "components":  2,
+                        "tests":  0,
+                        "testErrors":  0
+                    }
+                ],
+    "checks":  {
+                   "lostResponseNoSecondPut":  true,
+                   "lostResponseNoSqlRewrite":  true,
+                   "sameUuidAndSnapshotOnRecovery":  true,
+                   "normalSingleClientVersion2":  true,
+                   "unchangedRequestNoThirdOperation":  true,
+                   "olderReceiptPreservesVersion2":  true,
+                   "apiNormalRestauradaPorHTTPS":  true
+               },
+    "restauracion":  {
+                         "permisosAntes":  0,
+                         "permisosDespues":  0,
+                         "asignacionesTemporalesRetiradas":  3,
+                         "arnesRetirado":  true,
+                         "apiNormal":  "127.0.0.1:3008",
+                         "postgres":  "127.0.0.1:55438",
+                         "tunel":  "temporal activo hacia la API normal"
+                     }
+}

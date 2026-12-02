@@ -1,0 +1,47 @@
+<template>
+    <lightning-card title="Operaciones de clientes" icon-name="standard:work_order">
+        <div class="slds-p-around_medium">
+            <div class="slds-grid slds-wrap slds-gutters">
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                    <lightning-combobox label="Estado" options={estados} value={estado} onchange={filterState} disabled={busy}></lightning-combobox>
+                </div>
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                    <lightning-record-picker label="Cuenta" object-api-name="Account" value={cuentaId} onchange={filterAccount} disabled={busy}></lightning-record-picker>
+                </div>
+            </div>
+            <div class="slds-m-vertical_small">
+                <lightning-button label="Aplicar filtros" onclick={applyFilters} disabled={busy}></lightning-button>
+                <lightning-button class="slds-m-left_small" label="Actualizar estado" onclick={refresh} disabled={busy}></lightning-button>
+            </div>
+            <template lwc:if={busy}><lightning-spinner alternative-text="Procesando" size="small"></lightning-spinner></template>
+            <template lwc:if={error}><p class="slds-text-color_error" role="alert">{error}</p></template>
+            <template lwc:if={message}><p class="slds-m-bottom_small" role="status">{message}</p></template>
+            <lightning-datatable key-field="id" data={filas} columns={columns} onrowaction={open} hide-checkbox-column></lightning-datatable>
+            <template lwc:if={empty}><p>No hay solicitudes accesibles para estos filtros.</p></template>
+            <div class="slds-m-vertical_small">
+                <lightning-button label="Anterior" onclick={previous} disabled={noPrevious}></lightning-button>
+                <lightning-button class="slds-m-left_small" label="Siguiente" onclick={next} disabled={noNext}></lightning-button>
+            </div>
+            <template lwc:if={selected}>
+                <section aria-label="Detalle de solicitud" class="slds-box slds-m-top_medium">
+                    <h2 class="slds-text-heading_small">{selected.referencia} · {selected.cliente}</h2>
+                    <p>UUID: {selected.operacionId}</p><p>Versión: {selected.version}</p>
+                    <p>Estado: {selected.etiqueta}</p><p>{selected.trabajo}</p>
+                    <p>{selected.diagnostico}</p>
+                    <p>Envíos registrados: {selected.envios}. Cupos utilizados: {selected.cupos} de 3.</p>
+                    <p>Un cupo puede seguir ocupado si un trabajo terminó sin confirmar si llegó a enviar.</p>
+                    <div class="slds-m-vertical_small">
+                        <lightning-button label="Consultar resultado" onclick={query} disabled={noQuery}></lightning-button>
+                        <lightning-button class="slds-m-left_small" label="Recuperar operación" onclick={recover} disabled={noRecover}></lightning-button>
+                    </div>
+                    <p>{selected.motivoConsulta}</p><p>{selected.motivoRecuperacion}</p>
+                    <h3 class="slds-text-heading_small slds-m-top_medium">Historial</h3>
+                    <lightning-datatable key-field="Id" data={historial} columns={historyColumns} hide-checkbox-column></lightning-datatable>
+                    <template lwc:if={siguienteHistorial}>
+                        <lightning-button label="Cargar actuaciones anteriores" onclick={moreHistory} disabled={busy}></lightning-button>
+                    </template>
+                </section>
+            </template>
+        </div>
+    </lightning-card>
+</template>

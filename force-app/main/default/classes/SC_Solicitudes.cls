@@ -56,8 +56,7 @@ public with sharing class SC_Solicitudes {
         });
         // Permiso de escritura interno: la persona tiene solo lectura del seguimiento.
         insert operation;
-        operation.TrabajoId__c = System.enqueueJob(new SC_Envio(operation.Id));
-        update operation;
+        SC_Control.reservar(operation.Id,'Inicial');
         return cargar(operation.Id);
     }
     @AuraEnabled

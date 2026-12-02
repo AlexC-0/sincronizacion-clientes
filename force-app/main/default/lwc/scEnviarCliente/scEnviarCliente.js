@@ -1,4 +1,5 @@
 import { LightningElement, api } from 'lwc';
+import hasCommercial from '@salesforce/customPermission/SC_EnviarCliente';
 import solicitar from '@salesforce/apex/SC_Solicitudes.solicitar';
 import consultar from '@salesforce/apex/SC_Solicitudes.consultar';
 import { NavigationMixin } from 'lightning/navigation';
@@ -7,7 +8,8 @@ export default class ScEnviarCliente extends NavigationMixin(LightningElement) {
     result;
     busy = false;
     error;
-    get disabled() { return this.busy || !this.recordId; }
+    get disabled() { return this.busy || !this.recordId || !hasCommercial; }
+    get unauthorized() { return !hasCommercial; }
     get stateLabel() {
         return { Pendiente: 'Pendiente', Exito: 'Éxito', Fallo: 'Fallo', Desconocido: 'Resultado desconocido' }[this.result?.estado];
     }
