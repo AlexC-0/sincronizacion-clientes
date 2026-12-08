@@ -1,8 +1,10 @@
 # Sincronización de clientes
 
-API de demostración para enviar instantáneas de Account a PostgreSQL y recuperar el recibo de cada operación. Incluye componentes Salesforce preparados para solicitar y enviar esas instantáneas.
+Comercial solicita el alta o la actualización de un cliente desde una cuenta de Salesforce. El envío se procesa de forma asíncrona mediante Queueable y una API TypeScript guarda la instantánea en PostgreSQL junto con su recibo. Operaciones consulta ese recibo y puede recuperar un resultado incierto con el UUID y la instantánea originales, sin duplicar el cliente ni sobrescribir una versión posterior.
 
-Entrega 4 del 02/12/2026: **recorrido visual validado con Comercial, Operaciones y una identidad sin permisos de negocio; instalación local limpia y reinicio comprobados**. Las 12 pruebas PostgreSQL se ejecutaron de nuevo en una base aislada. Se conservan las 38 pruebas Apex de la entrega 3, sin nuevos despliegues. [Matriz AC-01 a AC-07](docs/STATUS.md), [entrega V1 y demo](docs/ENTREGA-V1.md), [evidencia nueva](docs/evidencias/ENTREGA-4.md), [contrato](docs/API.md), [operación](docs/OPERACIONES.md) e [instalación Salesforce](docs/SALESFORCE.md).
+La validación del 02/12/2026 acreditó AC-01 a AC-07 y dejó **V1 preparada para cierre**: sesiones ordinarias de Comercial, Operaciones y una identidad sin permisos; instalación local limpia y reinicio comprobados. Sus 12 pruebas HTTP/PostgreSQL se distinguen de las 38 pruebas Apex históricas con mocks y de las llamadas reales iniciadas técnicamente. [Matriz de aceptación](docs/STATUS.md), [demostración V1](docs/DEMO-V1.md), [índice de evidencias](docs/evidencias/README.md), [contrato](docs/API.md), [operación](docs/OPERACIONES.md) e [instalación Salesforce](docs/SALESFORCE.md).
+
+La [validación local del 08/12/2026](docs/evidencias/VALIDACION-LOCAL.md) documenta por separado las comprobaciones actuales de contratos, compilación, pruebas e integridad histórica. Docker, instalación en una org vacía, dos clics reales simultáneos y auditoría completa de accesibilidad conservan sus límites documentados.
 
 ## Arranque en Windows
 
@@ -60,9 +62,9 @@ Las migraciones son transaccionales y repetibles. La migración inicial conserva
 
 La aplicación Sincronización de clientes incluye la acción comercial en su ficha Account y la pantalla de Operaciones. [OPERACIONES.md](docs/OPERACIONES.md) explica permisos, consulta de recibos, recuperación y máximo de tres cupos de envío.
 
-La API tiene una ruta HTTPS temporal de Cloudflare comprobada desde Salesforce mediante Named/External Credential. URL y token permanecen fuera del repositorio. El túnel depende de su proceso y del equipo encendido; véase [HTTPS-DEMO.md](docs/HTTPS-DEMO.md). PostgreSQL sigue en loopback.
+La demostración del 02/12/2026 utilizó una ruta HTTPS temporal de Cloudflare comprobada desde Salesforce mediante Named/External Credential. URL y token permanecen fuera del repositorio. El túnel depende de su proceso y del equipo encendido; véase [HTTPS-DEMO.md](docs/HTTPS-DEMO.md). PostgreSQL sigue en loopback.
 
-La entrega 4 utilizó sesiones ordinarias separadas: Comercial creó cuentas desde la aplicación y solicitó los envíos; Operaciones consultó y recuperó desde la pantalla. Las tres identidades ficticias temporales quedaron desactivadas al terminar. Para otra demostración se necesita una identidad autorizada activa con los conjuntos de su función.
+La validación de pantallas utilizó sesiones ordinarias separadas: Comercial creó cuentas desde la aplicación y solicitó los envíos; Operaciones consultó y recuperó desde la pantalla. Las tres identidades ficticias temporales quedaron desactivadas al terminar. Para otra demostración se necesita una identidad autorizada activa con los conjuntos de su función.
 
 ## Instalación aislada y reinicio
 

@@ -1,6 +1,6 @@
 # Instalación y comprobación Salesforce
 
-Entrega 3 instalada en Developer Edition 00Dg700000R6f8zEAB el 02/12/2026. El manifiesto de producto contiene únicamente los componentes SC de sincronizacion-clientes. Los IDs y resultados de despliegue están en [la evidencia](evidencias/ENTREGA-3.md); se conservan las evidencias de las entregas anteriores.
+Envío y recuperación instalados en Developer Edition 00Dg700000R6f8zEAB el 02/12/2026. El manifiesto de producto contiene únicamente los componentes SC de sincronizacion-clientes. Los IDs y resultados de despliegue están en [la evidencia](evidencias/ENVIO-Y-RECUPERACION.md); se conservan las evidencias de las comprobaciones previas.
 
 ## Instalación o evolución en otro destino autorizado
 
@@ -17,7 +17,7 @@ El destino actual ya pasó validación y despliegue con 38 pruebas. No repetirlo
 
 ## Componentes y configuración de la aplicación
 
-SC_Solicitudes conserva la acción comercial: Account bloqueada, instantánea completa, UUID v4, versión por cambio y reutilización sin segundo encolado. SC_Control reserva generación, cupo e historial. SC_Trabajo procesa envío inicial, consulta o recuperación. SC_Recibos interpreta el contrato de PUT y GET. SC_Envio conserva compatibilidad con los trabajos de la entrega anterior.
+SC_Solicitudes conserva la acción comercial: Account bloqueada, instantánea completa, UUID v4, versión por cambio y reutilización sin segundo encolado. SC_Control reserva generación, cupo e historial. SC_Trabajo procesa envío inicial, consulta o recuperación. SC_Recibos interpreta el contrato de PUT y GET. SC_Envio conserva compatibilidad con los trabajos ya encolados sin generación; exige consultar su recibo antes de recuperar.
 
 SC_Operaciones expone lista, detalle y actuaciones. scOperaciones implementa la pestaña operativa. La aplicación SC_Clientes incluye Cuentas, Operaciones de clientes y Solicitudes. SC_Cuenta es una ficha Account exclusiva de esa aplicación; incorpora scEnviarCliente junto al detalle estándar. No modifica layouts ni fichas globales. La Quick Action Account.SC_EnviarCliente sigue disponible para añadirla a un layout específico si se requiere otra aplicación.
 
@@ -56,7 +56,7 @@ Referencia de configuración: [autenticación personalizada](https://help.salesf
 
 ## Comprobaciones
 
-Las 38 pruebas ejecutadas con RunSpecifiedTests incluyen las 15 anteriores y 23 de Operaciones. Utilizan usuarios aislados y HttpCalloutMock; se separan de los callouts reales de la demo.
+Las 38 pruebas históricas ejecutadas el 02/12/2026 con RunSpecifiedTests incluyen las 15 anteriores y 23 de Operaciones. Utilizan usuarios aislados y HttpCalloutMock; se separan de los callouts reales de la demo.
 
 La sonda real puede repetirse únicamente con credencial y permisos autorizados:
 
@@ -66,17 +66,17 @@ sf.cmd apex run --target-org $Target --file scripts/salesforce-probe.apex
 
 Debe recibir 404 y el código OPERACION_NO_ENCONTRADA. La sonda no crea clientes.
 
-Procedimiento comercial ordinario, comprobado en entrega 4: crear o seleccionar una cuenta ficticia accesible en la aplicación SC, enviar, esperar al resultado, vaciar el teléfono y enviar otra vez. Repetir sin cambios debe conservar la segunda solicitud. Cotejar con la SQL de evidencia una sola fila y dos recibos.
+Procedimiento comercial ordinario, comprobado en la validación de pantallas: crear o seleccionar una cuenta ficticia accesible en la aplicación SC, enviar, esperar al resultado, vaciar el teléfono y enviar otra vez. Repetir sin cambios debe conservar la segunda solicitud. Cotejar con la SQL de evidencia una sola fila y dos recibos.
 
 La consola permite consultar un recibo perdido y recuperar una operación no recibida. Los estados, contadores y reglas se describen en [OPERACIONES.md](OPERACIONES.md). El arnés de fallos no debe estar activo para el uso normal.
 
 ## Evidencias y límites
 
-La entrega 3 inició el recorrido técnico por Anonymous Apex. La entrega 4 inició altas, cambios, consultas y recuperación desde los componentes de la aplicación con sesiones ordinarias separadas. Los nuevos usuarios usaron el perfil existente Usuario de Platform estándar (00eg70000099BgnAAE), sin View All Data ni Modify All Data. Comercial recibió SC_Comercial + SC_Credencial, Operaciones SC_Operaciones + SC_Credencial y la tercera identidad ningún conjunto SC. Se completó el cambio inicial de contraseña de Salesforce en cada sesión privada, sin correos ni cambios de políticas.
+La comprobación de envío y recuperación inició el recorrido técnico por Anonymous Apex. La validación de pantallas inició altas, cambios, consultas y recuperación desde los componentes de la aplicación con sesiones ordinarias separadas. Los nuevos usuarios usaron el perfil existente Usuario de Platform estándar (00eg70000099BgnAAE), sin View All Data ni Modify All Data. Comercial recibió SC_Comercial + SC_Credencial, Operaciones SC_Operaciones + SC_Credencial y la tercera identidad ningún conjunto SC. Se completó el cambio inicial de contraseña de Salesforce en cada sesión privada, sin correos ni cambios de políticas.
 
-La evidencia visual nueva corresponde a las sesiones ordinarias de entrega 4. No se reprodujeron dos clics reales simultáneos; la evidencia transaccional previa se distingue en [STATUS.md](STATUS.md).
+La evidencia visual nueva corresponde a las sesiones ordinarias de la validación de pantallas. No se reprodujeron dos clics reales simultáneos; la evidencia transaccional previa se distingue en [STATUS.md](STATUS.md).
 
 
-En entrega 4 se recuperó el manifiesto por Metadata API y se contrastaron trece archivos de implementación de clases/LWC con los locales, sin diferencias tras normalizar saltos y extremos. No se reinstalaron componentes. El manifiesto y la configuración observada sustentan el procedimiento; no se ensayó una instalación Salesforce en una org vacía. Las credenciales se preparan antes de desplegar SC_Credencial; después se asignan los conjuntos y se abre SC_Clientes, cuya ficha específica evita sustituir páginas de otras aplicaciones.
+En la validación de pantallas se recuperó el manifiesto por Metadata API y se contrastaron trece archivos de implementación de clases/LWC con los locales, sin diferencias tras normalizar saltos y extremos. No se reinstalaron componentes. El manifiesto y la configuración observada sustentan el procedimiento; no se ensayó una instalación Salesforce en una org vacía. Las credenciales se preparan antes de desplegar SC_Credencial; después se asignan los conjuntos y se abre SC_Clientes, cuya ficha específica evita sustituir páginas de otras aplicaciones.
 
-Los tres usuarios ficticios de entrega 4 fueron desactivados al terminar, liberando sus tres licencias; Platform vuelve a 3/6. Se conservan cuentas y seguimiento, sin conceder permisos SC a la cuenta técnica. Para otra sesión funcional se requieren identidades activas expresamente autorizadas. No se habilitó Login As ni se modificaron perfiles, OWD o políticas globales. Los IDs y resultados están en [ENTREGA-4.json](evidencias/ENTREGA-4.json).
+Los tres usuarios ficticios de la validación de pantallas fueron desactivados al terminar, liberando sus tres licencias; Platform vuelve a 3/6. Se conservan cuentas y seguimiento, sin conceder permisos SC a la cuenta técnica. Para otra sesión funcional se requieren identidades activas expresamente autorizadas. No se habilitó Login As ni se modificaron perfiles, OWD o políticas globales. Los IDs y resultados están en [evidencia estructurada de pantallas](evidencias/ENTREGA-4.json).

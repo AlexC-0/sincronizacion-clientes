@@ -35,7 +35,7 @@ Identidad ficticia: orgId 00D000000000001EAA; accountId 001692355862200AAA.
 | 27126807-731d-4e3d-9aec-70421049ab74 | 1 | APLICADA |
 | 80f970f1-1f4f-4862-a5af-5d15e3bd020f | 2 | APLICADA |
 
-SQL confirma una fila para esa identidad, versión 2, telefono=null y operacion_id=80f970f1-1f4f-4862-a5af-5d15e3bd020f. Se conserva el recibo de v1 tras repetirlo. La salida completa ficticia está en DEMO-LOCAL.json.
+SQL confirma una fila para esa identidad, versión 2, telefono=null y operacion_id=80f970f1-1f4f-4862-a5af-5d15e3bd020f. Se conserva el recibo de v1 tras repetirlo. La salida completa ficticia está en la [evidencia de demo local](DEMO-LOCAL.json).
 
 ## Límites
 
@@ -45,8 +45,8 @@ La conversión sf project convert source --root-dir force-app --output-dir .loca
 
 Docker Desktop devolvió que no podía arrancar; WSL indicó servicio deshabilitado o sin dispositivos habilitados. Se conservó ese límite y se usó PostgreSQL nativo, sin modificar servicios globales.
 
-## Revisión de archivos
+## Comprobaciones de configuración
 
-Revisados los 63 archivos propios, incluidos .gitattributes, configuración, código, documentación, scripts y metadatos. Sin atribuciones de elaboración ni firmas añadidas. Token privado ausente de los archivos versionables; .env, .local, node_modules y dist excluidos. XML y scripts PowerShell parseados sin errores. Sin cambios en el índice Git.
+Token privado ausente de los archivos versionables; .env, .local, node_modules y dist excluidos. XML y scripts PowerShell parseados sin errores.
 
 Comprobación final del servicio reiniciado: 401 sin token y 404 OPERACION_NO_ENCONTRADA con token en loopback. Consulta SQL independiente: una fila de la identidad de demo en v2, teléfono null y dos recibos. La ejecución de la suite con TEST_DATABASE_URL apuntando a sincronizacion se rechazó antes de conectar; no se efectuó limpieza en esa base. Conversión final repetida a .local/metadata-final con status=0 y sin advertencias.

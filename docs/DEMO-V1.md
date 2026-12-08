@@ -1,6 +1,6 @@
-# Entrega V1 y demostración
+# Demostración de V1
 
-V1 cumple el alcance de demostración: alta y sincronización de clientes desde Salesforce, recibos persistentes y recuperación controlada. Validación final del 02/12/2026 sobre 0edcfa3 y los ajustes locales de entrega 4. [Matriz de aceptación](STATUS.md) y [evidencia](evidencias/ENTREGA-4.md).
+V1 cumple el alcance de demostración: alta y sincronización de clientes desde Salesforce, recibos persistentes y recuperación controlada. Validación final del 02/12/2026 sobre 0edcfa3 y los ajustes locales de arranque publicados en 61156ad. [Matriz de aceptación](STATUS.md) y [evidencia](evidencias/VALIDACION-DE-PANTALLAS.md).
 
 ## Demostración breve
 
@@ -22,9 +22,9 @@ Solución: API Node/TypeScript/PostgreSQL que identifica cada operación por UUI
 
 Decisiones: instantáneas completas y teléfono null explícito; unicidad de cliente y operación; recibo transaccional; versión monotónica; GET antes de reenviar; tres cupos con reserva y generación; interpretación común de recibos; permisos separados; base local y HTTPS temporal autenticado para la demo. No hay un control público que provoque fallos.
 
-Resultados: 12 pruebas HTTP/SQL correctas en instalación limpia; 38 pruebas Apex previas conservadas; sesiones ordinarias de tres roles; cinco clientes y dieciocho recibos nuevos; versión más reciente protegida incluso con llegada fuera de orden; recuperación tras commit sin reescritura y recuperación antes de llegada con los mismos bytes. Instalación local y reinicio reproducidos; trece fuentes Salesforce recuperadas coincidentes.
+Resultados históricos del 02/12/2026: 12 pruebas HTTP/SQL correctas en instalación limpia; 38 pruebas Apex previas conservadas; sesiones ordinarias de tres roles; cinco clientes y dieciocho recibos nuevos; versión más reciente protegida incluso con llegada fuera de orden; recuperación tras commit sin reescritura y recuperación antes de llegada con los mismos bytes. Instalación local y reinicio reproducidos; trece fuentes Salesforce recuperadas coincidentes.
 
-Límites: proyecto con datos ficticios; sin garantía de servicio productivo ni alojamiento permanente. No se ensayó Salesforce en una org vacía, dos clics simultáneos reales ni una auditoría completa de accesibilidad. La política Account ReadWrite permite acceso interno entre propietarios conforme a los permisos existentes. Estos límites no dejan un requisito obligatorio de esta V1 sin comprobar.
+Límites: Docker no se ejecutó por indisponibilidad de Docker Desktop/WSL; proyecto con datos ficticios; sin garantía de servicio productivo ni alojamiento permanente. No se ensayó Salesforce en una org vacía, dos clics simultáneos reales ni una auditoría completa de accesibilidad. La política Account ReadWrite permite acceso interno entre propietarios conforme a los permisos existentes. Estos límites no dejan un requisito obligatorio de esta V1 sin comprobar.
 
 ## Texto de portfolio
 

@@ -1,4 +1,4 @@
-# Entrega 3 — 02/12/2026
+# Envío y recuperación mediante llamadas reales — 02/12/2026
 
 ## Implementación e instalación
 
@@ -54,7 +54,7 @@ En la operación que no llegó, el arnés acreditó cero recibos antes del corte
 
 En la cuenta normal, modificar el teléfono creó v2 y una nueva operación. Solicitar otra vez sin cambios devolvió esa misma segunda solicitud, sin una tercera operación. Consultar el recibo de v1 después de v2 conservó el cliente en v2.
 
-Los métodos reales de lista y detalle comprobaron cuatro solicitudes finales, historial presente, consultas permitidas y recuperación deshabilitada por resultado definitivo. Los datos estructurados y comprobaciones están en [ENTREGA-3.json](ENTREGA-3.json).
+Los métodos reales de lista y detalle comprobaron cuatro solicitudes finales, historial presente, consultas permitidas y recuperación deshabilitada por resultado definitivo. Los datos estructurados y comprobaciones están en la [evidencia de llamadas reales](ENTREGA-3.json).
 
 ~~~sql
 SELECT org_id, account_id, version, telefono, operacion_id, actualizado_en, xmin, ctid
@@ -76,14 +76,12 @@ Dos validaciones de la ficha fallaron por nombres incorrectos del componente est
 
 Un sondeo de doble reserva dentro de Anonymous Apex se revirtió: AuraHandledException no puede lanzarse en ese contexto. No se presenta ese sondeo como una ejecución de doble clic real. La prueba aislada de doble reserva sí pasó; la recuperación real se ejecutó posteriormente sin ese sondeo y conservó el UUID.
 
-La captura local de resultados tuvo ajustes de lectura de archivos compartidos y de JSON UTF-16 de PowerShell; el cotejo final pasó tras corregirlos. No requirió cambios en las solicitudes persistidas.
-
 ## Cierre operativo
 
-El arnés se retiró y la API normal quedó restaurada en loopback:3008. El túnel de desarrollo apunta a esa API normal. No hay rutas públicas de provocación de fallos.
+Al cerrar la sesión del 02/12/2026 se retiró el arnés y la API normal quedó restaurada en loopback:3008. El túnel de desarrollo apuntaba a esa API normal. No había rutas públicas de provocación de fallos. Este registro no acredita la disponibilidad actual del túnel.
 
-Se retiraron de la cuenta técnica solo las asignaciones SC_Comercial, SC_Operaciones y SC_Credencial creadas temporalmente para esta demo, comparando con el inventario previo. Se conservan los conjuntos y credenciales, las cuentas ficticias y todas las evidencias. No hubo cambios en el índice Git, commits o push.
+Se retiraron de la cuenta técnica solo las asignaciones SC_Comercial, SC_Operaciones y SC_Credencial creadas temporalmente para esta demo, comparando con el inventario previo. Se conservan los conjuntos y credenciales, las cuentas ficticias y todas las evidencias.
 
-La revisión editorial abarca código, metadatos, scripts, documentación y plantillas propias afectados. Las evidencias exportadas no contienen tokens, URL privada del túnel ni cabeceras de autorización. V1 conserva los siete criterios y sus límites en STATUS.md.
+Las evidencias exportadas no contienen tokens, URL privada del túnel ni cabeceras de autorización. V1 conserva los siete criterios y sus límites en [la matriz de aceptación](../STATUS.md).
 
-Comprobación de cierre: inventarios previo y posterior de la cuenta técnica con cero asignaciones SC; tres asignaciones temporales retiradas. El control local de restauración se ajustó para interpretar arrays JSON y comparar los inventarios sin ambigüedad; la comprobación independiente final coincidió. SC_Comercial y SC_Operaciones no tenían asignados al completar su visibilidad de aplicación. API normal y túnel activos; arnés terminado. HTTP 401/404 vuelto a comprobar por la ruta pública. Revisión final de 104 archivos versionables: token y URL privada ausentes; búsqueda editorial sin coincidencias.
+Comprobación de cierre: inventarios previo y posterior de la cuenta técnica con cero asignaciones SC; tres asignaciones temporales retiradas. SC_Comercial y SC_Operaciones no tenían asignados al completar su visibilidad de aplicación. API normal y túnel activos; arnés terminado. HTTP 401/404 vuelto a comprobar por la ruta pública. Token y URL privada ausentes de los archivos publicables.

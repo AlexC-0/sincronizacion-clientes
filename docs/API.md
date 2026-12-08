@@ -93,7 +93,7 @@ Una versión inferior a la actual es VERSION_ANTIGUA, aunque coincida con alguna
 
 Una modificación nueva recibe otro UUID y una versión superior. Ejemplo: U1/v1 con teléfono X, U2/v2 con teléfono null. Repetir U1/v1 devuelve su éxito original y conserva v2. Enviar por primera vez U3/v1 cuando v2 ya existe devuelve VERSION_ANTIGUA.
 
-Ante una respuesta perdida no se sabe si se aplicó el cambio. Consultar GET con el mismo UUID. Si existe, usar ese recibo; si devuelve OPERACION_NO_ENCONTRADA, retransmitir el mismo PUT. El GET 404 no garantiza que una petición en vuelo no vaya a confirmar inmediatamente después; la retransmisión es segura por la serialización del UUID. No crear UUID ni versión nuevos por un problema de transporte.
+Ante una respuesta perdida no se sabe si se aplicó el cambio. Consultar primero GET con el mismo UUID. Un GET 200 acredita el resultado persistido, aplicado o rechazado, sin PUT adicional. Solo HTTP 404 con código OPERACION_NO_ENCONTRADA permite retransmitir el mismo PUT con UUID, versión e instantánea originales; otro 404, un 401, un timeout o una respuesta incoherente no lo permiten. Ese GET 404 no garantiza que una petición en vuelo no vaya a confirmar inmediatamente después; la retransmisión es segura por la serialización del UUID. No crear UUID ni versión nuevos por un problema de transporte. Salesforce limita cada operación a tres cupos de envío, incluido el inicial; véase [Operaciones y recuperación](OPERACIONES.md#tres-envíos-y-diagnóstico-de-trabajos).
 
 Un rechazo confirmado es un resultado definitivo: reenviar el mismo contenido devuelve ese rechazo. Corregir datos es una nueva modificación con nuevo UUID y versión.
 

@@ -1,8 +1,8 @@
-# Continuación y comprobación — 02/12/2026
+# Instalación inicial y pruebas de Salesforce — 02/12/2026
 
 ## Estado inicial y destino
 
-Raíz C:\Users\kaosk\source\repos\sincronizacion-clientes, main, origin AlexC-0/sincronizacion-clientes. HEAD fb5d2dd. Backend y metadatos de la entrega anterior presentes y versionados. .forceignore y force-app/main/default/lwc/jsconfig.json presentes sin seguimiento; conservados.
+Repositorio AlexC-0/sincronizacion-clientes, rama main; referencia inicial fb5d2dd. Backend y metadatos iniciales conservados.
 
 Se verificó Organization por CLI: Id 00Dg700000R6f8zEAB, Name ALTM, OrganizationType Developer Edition e IsSandbox=false. El dominio coincide con la sesión visible de desarrollo. No se realizaron modificaciones en los componentes de otros proyectos.
 
@@ -55,7 +55,7 @@ No es un recorrido originado en Salesforce.
 El selector --target-org no admitió una URL como identidad de autorización y devolvió NamedOrgNotFoundError. Se consultó el inventario local y se utilizó el usuario técnico cuyo dominio y orgId coinciden con el destino verificado.
 
 ~~~powershell
-$Target = 'alexcobian.000.0b6068796071@agentforce.com'
+$Target = '<usuario o alias verificado del destino>'
 sf.cmd data query --target-org $Target --query "SELECT Id, Name, OrganizationType, IsSandbox FROM Organization" --json
 sf.cmd project deploy start --dry-run --target-org $Target --manifest manifest/package.xml --test-level RunSpecifiedTests --tests SC_SolicitudesTest --wait 2 --json
 sf.cmd project deploy start --target-org $Target --manifest manifest/package.xml --test-level RunSpecifiedTests --tests SC_SolicitudesTest --wait 2 --json
@@ -78,8 +78,6 @@ El inventario final obtuvo cero solicitudes y cero intentos. No se asignó SC_Co
 
 La API se mantiene local. No se abrió un túnel ni se descargó cloudflared. No se verificó un certificado o petición HTTPS externa ni un callout real. Las comprobaciones Apex anteriores usan HttpCalloutMock.
 
-El recorrido de navegador no pudo ejecutarse desde el conector disponible, aunque la pestaña mostraba el grupo de conexión activo. La instalación y las comprobaciones remotas se realizaron por CLI con destino explícito. No se extrajeron identificadores internos del proceso del navegador.
+El recorrido de navegador no se ejecutó en esta comprobación. La instalación y las comprobaciones remotas se realizaron por CLI con destino explícito.
 
-No se ejecutaron staging, commits ni push. La revisión editorial final se limita a los archivos propios y a los nuevos documentos de evidencia; se conservan licencias y créditos legítimos.
-
-Comprobación final: HTTP local 401 NO_AUTORIZADO sin token y 404 OPERACION_NO_ENCONTRADA con token. SQL independiente confirma una fila en v2 con teléfono null y dos recibos para la identidad de demo de hoy. Revisados 68 archivos propios versionados o pendientes: token privado ausente y búsqueda editorial sin coincidencias en las fuentes y documentos. .env y .local están excluidos. El índice Git no contiene cambios preparados.
+Comprobación final: HTTP local 401 NO_AUTORIZADO sin token y 404 OPERACION_NO_ENCONTRADA con token. SQL independiente confirma una fila en v2 con teléfono null y dos recibos para la identidad de demo de hoy. Token privado ausente de las fuentes y documentos publicables. .env y .local están excluidos.

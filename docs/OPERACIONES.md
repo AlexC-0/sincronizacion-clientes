@@ -10,7 +10,7 @@ La aplicación **Sincronización de clientes** incluye Cuentas, Operaciones de c
 
 Los conjuntos no conceden View All, Modify All ni edición de solicitudes o intentos. El acceso a estos registros depende de Account por relaciones maestro-detalle. Apex revalida permiso personalizado, acceso a objetos/campos y cuenta al reservar y al ejecutar; las consultas de la pantalla usan modo usuario. La acción comercial aparece deshabilitada sin su permiso. Un usuario de Operaciones no puede crear modificaciones comerciales por invocación directa.
 
-La org de demostración tiene Account interno ReadWrite. Por ello, sus usuarios internos con lectura de Account pueden ver cuentas de otros propietarios según esa configuración preexistente. No se cambió la compartición global para esta entrega. Las pruebas de cuenta inaccesible ejercitan ausencia de acceso a objetos/campos; no demuestran una denegación entre dos propietarios bajo OWD Private.
+La org de demostración tiene Account interno ReadWrite. Por ello, sus usuarios internos con lectura de Account pueden ver cuentas de otros propietarios según esa configuración preexistente. No se cambió la compartición global para esta validación. Las pruebas de cuenta inaccesible ejercitan ausencia de acceso a objetos/campos; no demuestran una denegación entre dos propietarios bajo OWD Private.
 
 ## Uso de la pantalla
 
@@ -43,7 +43,7 @@ Los registros anteriores se adaptan al usarlos: los intentos sin Tipo__c cuentan
 
 ## Comprobaciones y límites
 
-La reserva repetida y la respuesta tardía se probaron en Apex. Esas pruebas acreditan la lógica transaccional, no una captura de dos clics reales simultáneos. La entrega 3 comprobó los callouts reales con la cuenta técnica y retiró sus permisos temporales. La entrega 4 completó las sesiones ordinarias de Comercial, Operaciones y sin permisos de negocio: [recorridos y capturas](evidencias/ENTREGA-4.md).
+El 02/12/2026 se comprobaron la reserva repetida y la respuesta tardía en Apex. Esas pruebas acreditan la lógica transaccional, no una captura de dos clics reales simultáneos. La [comprobación de envío y recuperación](evidencias/ENVIO-Y-RECUPERACION.md) acreditó callouts reales con la cuenta técnica; sus permisos temporales se retiraron. La validación de pantallas completó las sesiones ordinarias de Comercial, Operaciones y la identidad sin permisos de negocio: [recorridos y capturas](evidencias/VALIDACION-DE-PANTALLAS.md).
 
 El arnés scripts/demo-harness.ts se usa únicamente con fixtures ficticios declarados en .local/harness.json. Publica el mismo contrato autenticado en loopback:3008 y mantiene la API interna en loopback:3010. No añade rutas, cabeceras ni parámetros públicos de provocación de fallos. Para cada UUID de las cuentas declaradas, corta una sola respuesta después del commit o una sola petición antes de llegar. La auditoría privada no guarda Authorization ni cuerpos completos. Registra SHA-256 del cuerpo de cada PUT autenticado para cotejar que una recuperación conserva los bytes originales.
 
@@ -71,9 +71,9 @@ Mantener el túnel apuntando a loopback:3008. Desde la aplicación, enviar una p
 
 Consultar también el recibo de v1 normal tras v2 y comprobar que la fila mantiene v2. Usar las consultas SQL de la evidencia con los IDs nuevos. El arnés escribe auditoría en .local/harness-audit.ndjson y consume cada fallo una sola vez por UUID durante ese proceso. No reutilizar el proceso o los fixtures para otra operación comercial.
 
-Al finalizar, detener el arnés, arrancar npm start en su lugar y retirar los permisos que fueran temporales. Conservar los datos ficticios y los recibos. La ejecución visual de estas instrucciones quedó comprobada en entrega 4 con cuentas nuevas y sesiones ordinarias. Sus datos se conservan; el arnés está retirado.
+Al finalizar, detener el arnés, arrancar npm start en su lugar y retirar los permisos que fueran temporales. Conservar los datos ficticios y los recibos. La ejecución visual de estas instrucciones quedó comprobada en la validación de pantallas con cuentas nuevas y sesiones ordinarias. Sus datos se conservaron y el arnés se retiró al cerrar aquella sesión.
 
-## Resultado visual de entrega 4
+## Validación desde Comercial y Operaciones
 
 Comercial creó cinco cuentas ficticias desde Nuevo. En la cuenta normal se observaron Pendiente y Éxito, el borrado del teléfono en v2 y la repetición sin operación nueva. Un teléfono no admitido por el contrato mostró Fallo con el campo indicado; la corrección produjo otra solicitud. Operaciones consultó el recibo histórico, filtró por estado y cuenta, revisó detalle/historial y recuperó ambos fallos de transporte mediante los botones.
 
